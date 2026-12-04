@@ -10,7 +10,7 @@
     "source_url": "https://et.linkedin.com/jobs/view/senior-staff-principal-engineer-at-canonical-4487864525",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-03T04:57:31.320Z",
+    "scraped_at": "2026-12-04T05:51:12.450Z",
     "raw_fields": {
       "li_job_id": "4487864525",
       "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
@@ -28,28 +28,10 @@
     "source_url": "https://et.linkedin.com/jobs/view/community-engineer-multiple-roles-and-seniority-levels-at-canonical-4487861623",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-03T04:57:31.321Z",
+    "scraped_at": "2026-12-04T05:51:12.451Z",
     "raw_fields": {
       "li_job_id": "4487861623",
       "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Senior Electronic Engineer",
-    "organization": "Mule Wave",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-01",
-    "country": "",
-    "city": "Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/senior-electronic-engineer-at-mule-wave-4497068257",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-03T04:57:31.323Z",
-    "raw_fields": {
-      "li_job_id": "4497068257",
-      "location_raw": "Addis Ababa, Ethiopia"
     },
     "_sourceId": "linkedin-ethiopia"
   },
@@ -64,28 +46,10 @@
     "source_url": "https://et.linkedin.com/jobs/view/staff-nurse-4496729426",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-03T04:57:31.324Z",
+    "scraped_at": "2026-12-04T05:51:12.454Z",
     "raw_fields": {
       "li_job_id": "4496729426",
       "location_raw": "Region 14, Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Senior Finance and HR Officer",
-    "organization": "HABTech Solutions",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-02",
-    "country": "",
-    "city": "Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/senior-finance-and-hr-officer-at-habtech-solutions-4497643835",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-03T04:57:31.325Z",
-    "raw_fields": {
-      "li_job_id": "4497643835",
-      "location_raw": "Addis Ababa, Ethiopia"
     },
     "_sourceId": "linkedin-ethiopia"
   },
@@ -100,7 +64,7 @@
     "source_url": "https://et.linkedin.com/jobs/view/commercial-bid-administrator-at-menzies-aviation-4497633661",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-03T04:57:31.326Z",
+    "scraped_at": "2026-12-04T05:51:12.454Z",
     "raw_fields": {
       "li_job_id": "4497633661",
       "location_raw": "Central, Tigray, Ethiopia"
