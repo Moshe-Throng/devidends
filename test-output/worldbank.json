@@ -1,9 +1,51 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-04T05:53:45.027Z",
+    "scraped_at": "2026-12-05T14:12:08.153Z",
     "count": 19
   },
   "opportunities": [
+    {
+      "title": "Consultancy Services for Design and Study of Irrigation and Multipurpose Water Schemes in Dawe Sarar, Qumbi, A/Rede, Midhaga Tola, Arero, G/Dola, Dhas, Rayitu and G/Oda Woredas",
+      "organization": "World Bank",
+      "description": "Consultancy Services for Design and Study of Irrigation and Multipurpose Water Schemes in Dawe Sarar, Qumbi, A/Rede, Midhaga Tola, Arero, G/Dola, Dhas, Rayitu and G/Oda Woredas\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Quality And Cost-Based Selection\n\nNotice Type: Request for Expression of Interest\n\nReference: ET-ORO-RPCU-570400-CS-QCBS\n\nContact: Addis Ababa, Ethiopia",
+      "deadline": "2026-12-15",
+      "published": null,
+      "country": "Ethiopia",
+      "city": null,
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485614",
+      "source_domain": "worldbank.org",
+      "content_type": "tender",
+      "scraped_at": "2026-12-05T14:09:20.667Z",
+      "raw_fields": {
+        "notice_type": "Request for Expression of Interest",
+        "procurement_method": "QCBS",
+        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
+        "project_id": "P180076",
+        "bid_reference": "ET-ORO-RPCU-570400-CS-QCBS",
+        "sector": ""
+      }
+    },
+    {
+      "title": "Consultancy service for Feasibility Study & Detail Designs for Solar Powered Small-Scale Pumping Irrigation Scheme in Dolo bay,Dekasuftu,Mubarak, Jarti, Hadagalo,Elele and Adadle project Woredas",
+      "organization": "World Bank",
+      "description": "Consultancy service for Feasibility Study & Detail Designs for Solar Powered Small-Scale Pumping Irrigation Scheme in Dolo bay,Dekasuftu,Mubarak, Jarti, Hadagalo,Elele and Adadle project Woredas\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Quality And Cost-Based Selection\n\nNotice Type: Request for Expression of Interest\n\nReference: ET-SOM- RPCU-570307-CS-QCBS\n\nContact: Jigjiga, Ethiopia",
+      "deadline": "2026-12-24",
+      "published": null,
+      "country": "Ethiopia",
+      "city": null,
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415",
+      "source_domain": "worldbank.org",
+      "content_type": "tender",
+      "scraped_at": "2026-12-05T14:09:20.667Z",
+      "raw_fields": {
+        "notice_type": "Request for Expression of Interest",
+        "procurement_method": "QCBS",
+        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
+        "project_id": "P180076",
+        "bid_reference": "ET-SOM- RPCU-570307-CS-QCBS",
+        "sector": ""
+      }
+    },
     {
       "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
       "organization": "World Bank",
@@ -15,7 +57,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-04T05:51:12.390Z",
+      "scraped_at": "2026-12-05T14:09:20.667Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -36,7 +78,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-04T05:51:12.391Z",
+      "scraped_at": "2026-12-05T14:09:20.667Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -57,34 +99,13 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483618",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-04T05:51:12.391Z",
+      "scraped_at": "2026-12-05T14:09:20.667Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
         "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
         "project_id": "P180076",
         "bid_reference": "ET-SOM- RPCU-570305-CS-QCBS",
-        "sector": ""
-      }
-    },
-    {
-      "title": "Consultancy Services for Study and Detailed Design for Rial Malow gravel access road (15KM) in Lare Woreda, Gier - Pior gravel access road (27KM) in Makuey Woreda, Matar town - Pibor gravel access road (25KM) in Wantuwo & Jikow Woreda, Akula - Wankay grav",
-      "organization": "World Bank",
-      "description": "Consultancy Services for Study and Detailed Design for Rial Malow gravel access road (15KM) in Lare Woreda, Gier - Pior gravel access road (27KM) in Makuey Woreda, Matar town - Pibor gravel access road (25KM) in Wantuwo & Jikow Woreda, Akula - Wankay grav\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Quality And Cost-Based Selection\n\nNotice Type: Request for Expression of Interest\n\nReference: ET-GAM-RPCU-570828-CS-QCBS\n\nContact: Gembella,\nEthiopia",
-      "deadline": "2026-12-04",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482871",
-      "source_domain": "worldbank.org",
-      "content_type": "tender",
-      "scraped_at": "2026-12-04T05:51:12.391Z",
-      "raw_fields": {
-        "notice_type": "Request for Expression of Interest",
-        "procurement_method": "QCBS",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-GAM-RPCU-570828-CS-QCBS",
         "sector": ""
       }
     },
@@ -99,7 +120,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482262",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-04T05:51:12.391Z",
+      "scraped_at": "2026-12-05T14:09:20.667Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -110,65 +131,44 @@
       }
     },
     {
-      "title": "Consultancy service for Feasibility Study & Detail Designs for Nine (9) Groundwater Investigation for Borehole Drilling of Bilcilbur,Dagahmadow,Goljano,Shabeley, Danot(two sites),Kohle, Mula & Daror project woredas",
+      "title": "Procurement of Safety Materials and hand tools for Debre Markos, Motta, Finoteselam, Enjibara, Bahir Dar, Gondar, Genda Wuha, Debark, Debre Tabor and Dabat cities in Amhara Region through framework Agreement",
       "organization": "World Bank",
-      "description": "Consultancy service for Feasibility Study & Detail Designs for Nine (9) Groundwater Investigation for Borehole Drilling of Bilcilbur,Dagahmadow,Goljano,Shabeley, Danot(two sites),Kohle, Mula & Daror project woredas\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Quality And Cost-Based Selection\n\nNotice Type: Request for Expression of Interest\n\nReference: ET-SOM- RPCU-570292-CS-QCBS\n\nContact: Jigjiga, Ethiopia",
-      "deadline": "2026-12-04",
+      "description": "Procurement of Safety Materials and hand tools for Debre Markos, Motta, Finoteselam, Enjibara, Bahir Dar, Gondar, Genda Wuha, Debark, Debre Tabor and Dabat cities in Amhara Region through framework Agreement\n\nProject: Urban Productive Safety Net and Jobs Project\n\nMethod: Request for Bids\n\nNotice Type: Invitation for Bids\n\nReference: ET-AMHARA UDIB-561268-GO-RFB\n\nContact: Amhara Region, Ethiopia",
+      "deadline": "2027-01-11",
       "published": null,
       "country": "Ethiopia",
       "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481417",
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485464",
       "source_domain": "worldbank.org",
-      "content_type": "tender",
-      "scraped_at": "2026-12-04T05:51:12.391Z",
+      "content_type": "consulting",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
-        "notice_type": "Request for Expression of Interest",
-        "procurement_method": "QCBS",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-SOM- RPCU-570292-CS-QCBS",
+        "notice_type": "Invitation for Bids",
+        "procurement_method": "Request for Bids",
+        "project_name": "Urban Productive Safety Net and Jobs Project",
+        "project_id": "P169943",
+        "bid_reference": "ET-AMHARA UDIB-561268-GO-RFB",
         "sector": ""
       }
     },
     {
-      "title": "Consultancy service for Feasibility Study & Detail Designs for Nine (9) Groundwater Investigation for Borehole Drilling of Harwo,Dambal(two sites),Hadagalo, Shilabo (two sites),Lagahida, Mayumuluko & Dunyar project woredas",
+      "title": "Procurement of Safety Materials and hand tools for Sekota, Lalibela, Woldya, Dessie, Kombolcha, Kemise, Shewarobit and Debre Birhan cities in Amhara Region, through framework Agreement",
       "organization": "World Bank",
-      "description": "Consultancy service for Feasibility Study & Detail Designs for Nine (9) Groundwater Investigation for Borehole Drilling of Harwo,Dambal(two sites),Hadagalo, Shilabo (two sites),Lagahida, Mayumuluko & Dunyar project woredas\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Quality And Cost-Based Selection\n\nNotice Type: Request for Expression of Interest\n\nReference: ET-SOM- RPCU-570299-CS-QCBS\n\nContact: Jigjiga, Ethiopia",
-      "deadline": "2026-12-04",
+      "description": "Procurement of Safety Materials and hand tools for Sekota, Lalibela, Woldya, Dessie, Kombolcha, Kemise, Shewarobit and Debre Birhan cities in Amhara Region, through framework Agreement\n\nProject: Urban Productive Safety Net and Jobs Project\n\nMethod: Request for Bids\n\nNotice Type: Invitation for Bids\n\nReference: ET-AMHARA UDIB-561148-GO-RFB\n\nContact: Amhara Region, Ethiopia",
+      "deadline": "2027-01-11",
       "published": null,
       "country": "Ethiopia",
       "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481408",
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
       "source_domain": "worldbank.org",
-      "content_type": "tender",
-      "scraped_at": "2026-12-04T05:51:12.391Z",
+      "content_type": "consulting",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
-        "notice_type": "Request for Expression of Interest",
-        "procurement_method": "QCBS",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-SOM- RPCU-570299-CS-QCBS",
-        "sector": ""
-      }
-    },
-    {
-      "title": "\"Consultancy service for Feasibility Study & Detail Designs for Medium Span Bridges and Gravel Access Road in Aware, Kubi, Hadagalo & Hamaro and Guredamole, Mubarak, El-Ogaden, Hararey, Dambal & Shilabo Projects Woredas \"",
-      "organization": "World Bank",
-      "description": "\"Consultancy service for Feasibility Study & Detail Designs for Medium Span Bridges and Gravel Access Road in Aware, Kubi, Hadagalo & Hamaro and Guredamole, Mubarak, El-Ogaden, Hararey, Dambal & Shilabo Projects Woredas \"\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Quality And Cost-Based Selection\n\nNotice Type: Request for Expression of Interest\n\nReference: ET-SOM- RPCU-570309-CS-QCBS\n\nContact: Jigjiga, Ethiopia",
-      "deadline": "2026-12-04",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481406",
-      "source_domain": "worldbank.org",
-      "content_type": "tender",
-      "scraped_at": "2026-12-04T05:51:12.391Z",
-      "raw_fields": {
-        "notice_type": "Request for Expression of Interest",
-        "procurement_method": "QCBS",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-SOM- RPCU-570309-CS-QCBS",
+        "notice_type": "Invitation for Bids",
+        "procurement_method": "Request for Bids",
+        "project_name": "Urban Productive Safety Net and Jobs Project",
+        "project_id": "P169943",
+        "bid_reference": "ET-AMHARA UDIB-561148-GO-RFB",
         "sector": ""
       }
     },
@@ -183,7 +183,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485035",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-04T05:51:12.571Z",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -204,7 +204,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484841",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-04T05:51:12.571Z",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -225,7 +225,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484254",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-04T05:51:12.571Z",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -246,7 +246,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482815",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-04T05:51:12.571Z",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -267,7 +267,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482812",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-04T05:51:12.571Z",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -288,7 +288,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481880",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-04T05:51:12.571Z",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -309,7 +309,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480895",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-04T05:51:12.571Z",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -330,7 +330,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479979",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-04T05:51:12.571Z",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -351,7 +351,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479980",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-04T05:51:12.571Z",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -372,7 +372,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477002",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-04T05:51:12.571Z",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -393,7 +393,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00472842",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-04T05:51:12.571Z",
+      "scraped_at": "2026-12-05T14:09:21.013Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",

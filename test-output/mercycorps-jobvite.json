@@ -1,19 +1,5 @@
 [
   {
-    "title": "Web Engineering Consultant\n                \n                \n\n        \n            Africa - Various Locations,\n            Kenya",
-    "organization": "Mercy Corps",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Unknown",
-    "city": null,
-    "source_url": "https://jobs.jobvite.com/mercycorps/job/oPo3AfwA",
-    "source_domain": "jobvite.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-04T05:51:14.589Z",
-    "_sourceId": "mercycorps-jobvite"
-  },
-  {
     "title": "Sprout Junior Product Development Engineering Consultant\n                \n                \n\n        \n            Africa - Various Locations,\n            Kenya",
     "organization": "Mercy Corps",
     "description": "",
@@ -24,7 +10,21 @@
     "source_url": "https://jobs.jobvite.com/mercycorps/job/ofo3Afw0",
     "source_domain": "jobvite.com",
     "content_type": "job",
-    "scraped_at": "2026-12-04T05:51:14.589Z",
+    "scraped_at": "2026-12-05T14:09:27.571Z",
+    "_sourceId": "mercycorps-jobvite"
+  },
+  {
+    "title": "Web Engineering Consultant\n                \n                \n\n        \n            Africa - Various Locations,\n            Kenya",
+    "organization": "Mercy Corps",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Unknown",
+    "city": null,
+    "source_url": "https://jobs.jobvite.com/mercycorps/job/oPo3AfwA",
+    "source_domain": "jobvite.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-05T14:09:27.571Z",
     "_sourceId": "mercycorps-jobvite"
   }
 ]
