@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-07T16:51:51.331Z",
-    "count": 21
+    "scraped_at": "2026-12-08T16:32:45.019Z",
+    "count": 20
   },
   "opportunities": [
     {
@@ -15,7 +15,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485810",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-07T16:49:14.057Z",
+      "scraped_at": "2026-12-08T16:30:17.401Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -36,7 +36,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485803",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-07T16:49:14.057Z",
+      "scraped_at": "2026-12-08T16:30:17.401Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -57,7 +57,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485614",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-07T16:49:14.057Z",
+      "scraped_at": "2026-12-08T16:30:17.401Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -78,7 +78,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-07T16:49:14.057Z",
+      "scraped_at": "2026-12-08T16:30:17.401Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -99,7 +99,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-07T16:49:14.057Z",
+      "scraped_at": "2026-12-08T16:30:17.401Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -120,7 +120,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-07T16:49:14.057Z",
+      "scraped_at": "2026-12-08T16:30:17.401Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -141,7 +141,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483618",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-07T16:49:14.057Z",
+      "scraped_at": "2026-12-08T16:30:17.401Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -162,13 +162,34 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482262",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-07T16:49:14.057Z",
+      "scraped_at": "2026-12-08T16:30:17.401Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
         "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
         "project_id": "P180076",
         "bid_reference": "ET-AFR-RPCU-569670-CS-QCBS",
+        "sector": ""
+      }
+    },
+    {
+      "title": "Procurement for the Construction of Livestock Collection Center Corridor for Dolo-bay and Mubarak project woredas.",
+      "organization": "World Bank",
+      "description": "Procurement for the Construction of Livestock Collection Center Corridor for Dolo-bay and Mubarak project woredas.\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Request for Bids\n\nNotice Type: Invitation for Bids\n\nReference: ET-SOM- RPCU-570427-CW-RFB\n\nContact: Jigjiga, Ethiopia",
+      "deadline": "2027-01-06",
+      "published": null,
+      "country": "Ethiopia",
+      "city": null,
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485925",
+      "source_domain": "worldbank.org",
+      "content_type": "consulting",
+      "scraped_at": "2026-12-08T16:30:17.673Z",
+      "raw_fields": {
+        "notice_type": "Invitation for Bids",
+        "procurement_method": "Request for Bids",
+        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
+        "project_id": "P180076",
+        "bid_reference": "ET-SOM- RPCU-570427-CW-RFB",
         "sector": ""
       }
     },
@@ -183,7 +204,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485464",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.463Z",
+      "scraped_at": "2026-12-08T16:30:17.674Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -204,7 +225,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.463Z",
+      "scraped_at": "2026-12-08T16:30:17.674Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -225,7 +246,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485035",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.463Z",
+      "scraped_at": "2026-12-08T16:30:17.674Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -246,7 +267,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484841",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.463Z",
+      "scraped_at": "2026-12-08T16:30:17.674Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -267,7 +288,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484254",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.463Z",
+      "scraped_at": "2026-12-08T16:30:17.674Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -288,7 +309,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482815",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.463Z",
+      "scraped_at": "2026-12-08T16:30:17.674Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -309,7 +330,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482812",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.463Z",
+      "scraped_at": "2026-12-08T16:30:17.674Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -330,7 +351,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481880",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.463Z",
+      "scraped_at": "2026-12-08T16:30:17.674Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -351,55 +372,13 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480895",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.463Z",
+      "scraped_at": "2026-12-08T16:30:17.674Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
         "project_name": "Power Sector Reform, Investment and Modernization in Ethiopia (PRIME-1)",
         "project_id": "P176731",
         "bid_reference": "ET-EEU-530087-CW-RFB",
-        "sector": ""
-      }
-    },
-    {
-      "title": "Construction of Liquid Nitrogen Plant in Dubti Woreda",
-      "organization": "World Bank",
-      "description": "Construction of Liquid Nitrogen Plant in Dubti Woreda\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Request for Bids\n\nNotice Type: Invitation for Bids\n\nReference: ET-AFR-RPCU-589815-CW-RFB\n\nContact: Semera,\nEthiopia",
-      "deadline": "2026-12-07",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479979",
-      "source_domain": "worldbank.org",
-      "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.463Z",
-      "raw_fields": {
-        "notice_type": "Invitation for Bids",
-        "procurement_method": "Request for Bids",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-AFR-RPCU-589815-CW-RFB",
-        "sector": ""
-      }
-    },
-    {
-      "title": "Construction of Poultry multiplication and feed processing centre in Dubti Woreda",
-      "organization": "World Bank",
-      "description": "Construction of Poultry multiplication and feed processing centre in Dubti Woreda\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Request for Bids\n\nNotice Type: Invitation for Bids\n\nReference: ET-AFR-RPCU-589814-CW-RFB\n\nContact: Semera,\nEthiopia",
-      "deadline": "2026-12-07",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479980",
-      "source_domain": "worldbank.org",
-      "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.463Z",
-      "raw_fields": {
-        "notice_type": "Invitation for Bids",
-        "procurement_method": "Request for Bids",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-AFR-RPCU-589814-CW-RFB",
         "sector": ""
       }
     },
@@ -414,7 +393,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00477002",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.464Z",
+      "scraped_at": "2026-12-08T16:30:17.674Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -435,7 +414,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00472842",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-07T16:49:14.464Z",
+      "scraped_at": "2026-12-08T16:30:17.674Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",

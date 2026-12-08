@@ -10,7 +10,7 @@
     "source_url": "https://et.linkedin.com/jobs/view/senior-staff-principal-engineer-at-canonical-4487864525",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-07T16:49:13.493Z",
+    "scraped_at": "2026-12-08T16:30:17.521Z",
     "raw_fields": {
       "li_job_id": "4487864525",
       "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
@@ -28,7 +28,7 @@
     "source_url": "https://et.linkedin.com/jobs/view/community-engineer-multiple-roles-and-seniority-levels-at-canonical-4487861623",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-07T16:49:13.494Z",
+    "scraped_at": "2026-12-08T16:30:17.523Z",
     "raw_fields": {
       "li_job_id": "4487861623",
       "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
@@ -36,20 +36,56 @@
     "_sourceId": "linkedin-ethiopia"
   },
   {
-    "title": "Administrative Assistant",
-    "organization": "Supreme Court of Tigray",
+    "title": "Video Editing & Graphics",
+    "organization": ",...",
     "description": "",
     "deadline": null,
-    "published": "2026-12-05",
+    "published": "2026-12-08",
     "country": "",
-    "city": "Mek'elē, Tigray, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/administrative-assistant-4498863388",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/video-editing-graphics-4499297432",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-07T16:49:13.497Z",
+    "scraped_at": "2026-12-08T16:30:17.526Z",
     "raw_fields": {
-      "li_job_id": "4498863388",
-      "location_raw": "Mek'elē, Tigray, Ethiopia"
+      "li_job_id": "4499297432",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "موظف مبيعات",
+    "organization": "Ashraf For Plastic Manufacturing",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-07",
+    "country": "",
+    "city": "Dire Dawa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/%D9%85%D9%88%D8%B8%D9%81-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-at-ashraf-for-plastic-manufacturing-4013426670",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-08T16:30:19.220Z",
+    "raw_fields": {
+      "li_job_id": "4013426670",
+      "location_raw": "Dire Dawa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Carrier Relations Manager - Ethiopia",
+    "organization": "ArpuPlus - ARPU Telecommunications Services",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-03",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/carrier-relations-manager-ethiopia-at-arpuplus-arpu-telecommunications-services-4498131664",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-08T16:30:19.220Z",
+    "raw_fields": {
+      "li_job_id": "4498131664",
+      "location_raw": "Ethiopia"
     },
     "_sourceId": "linkedin-ethiopia"
   },
@@ -64,7 +100,7 @@
     "source_url": "https://et.linkedin.com/jobs/view/field-sales-marketing-associate-at-stringz-technologies-4496485218",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-07T16:49:15.300Z",
+    "scraped_at": "2026-12-08T16:30:19.221Z",
     "raw_fields": {
       "li_job_id": "4496485218",
       "location_raw": "Addis Ababa, Ethiopia"
@@ -72,19 +108,55 @@
     "_sourceId": "linkedin-ethiopia"
   },
   {
-    "title": "Creative Director & Video Producer",
-    "organization": "Ignite Software Solutions",
+    "title": "Lead researcher Child Domestic Servitude in Ethiopia",
+    "organization": "Global Path Research and Analytics",
     "description": "",
     "deadline": null,
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "country": "",
     "city": "Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/creative-director-video-producer-at-ignite-software-solutions-4499231864",
+    "source_url": "https://et.linkedin.com/jobs/view/lead-researcher-child-domestic-servitude-in-ethiopia-at-global-path-research-and-analytics-4499006301",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-07T16:49:15.300Z",
+    "scraped_at": "2026-12-08T16:30:19.225Z",
     "raw_fields": {
-      "li_job_id": "4499231864",
+      "li_job_id": "4499006301",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Analyst",
+    "organization": "Alkebulan Trade House",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-08",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/analyst-at-alkebulan-trade-house-4499828535",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-08T16:30:19.226Z",
+    "raw_fields": {
+      "li_job_id": "4499828535",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Physiotherapist",
+    "organization": "Efoy Physiotherapy",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-08",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/physiotherapist-4499854993",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-08T16:30:19.226Z",
+    "raw_fields": {
+      "li_job_id": "4499854993",
       "location_raw": "Addis Ababa, Ethiopia"
     },
     "_sourceId": "linkedin-ethiopia"
@@ -100,7 +172,7 @@
     "source_url": "https://et.linkedin.com/jobs/view/senior-physiotherapist-at-redat-medical-plaza-4497726941",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-07T16:49:15.300Z",
+    "scraped_at": "2026-12-08T16:30:19.226Z",
     "raw_fields": {
       "li_job_id": "4497726941",
       "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
@@ -108,74 +180,20 @@
     "_sourceId": "linkedin-ethiopia"
   },
   {
-    "title": "Program Manager II - Emergency (Ethiopia)",
-    "organization": "Catholic Relief Services",
+    "title": "Telemarketing Representative",
+    "organization": "eQUB",
     "description": "",
     "deadline": null,
-    "published": "2026-12-04",
+    "published": "2026-12-08",
     "country": "",
     "city": "Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/program-manager-ii-emergency-ethiopia-at-catholic-relief-services-4496111674",
+    "source_url": "https://et.linkedin.com/jobs/view/telemarketing-representative-at-equb-4496469167",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-07T16:49:15.301Z",
+    "scraped_at": "2026-12-08T16:30:19.227Z",
     "raw_fields": {
-      "li_job_id": "4496111674",
+      "li_job_id": "4496469167",
       "location_raw": "Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Senior IT Support Officer",
-    "organization": "KADISCO General Hospital",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-07",
-    "country": "",
-    "city": "Addis Ababa, Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/senior-it-support-officer-4499245232",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-07T16:49:15.301Z",
-    "raw_fields": {
-      "li_job_id": "4499245232",
-      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Head of Risk, Eastern Africa",
-    "organization": "Visa",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-04",
-    "country": "",
-    "city": "Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/head-of-risk-eastern-africa-at-visa-4474156613",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-07T16:49:15.301Z",
-    "raw_fields": {
-      "li_job_id": "4474156613",
-      "location_raw": "Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Assistant Manager",
-    "organization": "Lion international bank",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-04",
-    "country": "",
-    "city": "Mek'elē, Tigray, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/assistant-manager-4495472453",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-07T16:49:15.302Z",
-    "raw_fields": {
-      "li_job_id": "4495472453",
-      "location_raw": "Mek'elē, Tigray, Ethiopia"
     },
     "_sourceId": "linkedin-ethiopia"
   }
