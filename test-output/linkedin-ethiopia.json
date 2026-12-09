@@ -1,198 +1,54 @@
 [
   {
-    "title": "Senior/Staff/Principal Engineer",
+    "title": "General Counsel (remote)",
     "organization": "Canonical",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-02",
-    "country": "",
-    "city": "Addis Ababa, Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/senior-staff-principal-engineer-at-canonical-4487864525",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-08T16:30:17.521Z",
-    "raw_fields": {
-      "li_job_id": "4487864525",
-      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Community Engineer (multiple roles and seniority levels)",
-    "organization": "Canonical",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-02",
-    "country": "",
-    "city": "Addis Ababa, Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/community-engineer-multiple-roles-and-seniority-levels-at-canonical-4487861623",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-08T16:30:17.523Z",
-    "raw_fields": {
-      "li_job_id": "4487861623",
-      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Video Editing & Graphics",
-    "organization": ",...",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-08",
-    "country": "",
-    "city": "Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/video-editing-graphics-4499297432",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-08T16:30:17.526Z",
-    "raw_fields": {
-      "li_job_id": "4499297432",
-      "location_raw": "Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "موظف مبيعات",
-    "organization": "Ashraf For Plastic Manufacturing",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-07",
-    "country": "",
-    "city": "Dire Dawa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/%D9%85%D9%88%D8%B8%D9%81-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-at-ashraf-for-plastic-manufacturing-4013426670",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-08T16:30:19.220Z",
-    "raw_fields": {
-      "li_job_id": "4013426670",
-      "location_raw": "Dire Dawa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Carrier Relations Manager - Ethiopia",
-    "organization": "ArpuPlus - ARPU Telecommunications Services",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-03",
-    "country": "",
-    "city": "Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/carrier-relations-manager-ethiopia-at-arpuplus-arpu-telecommunications-services-4498131664",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-08T16:30:19.220Z",
-    "raw_fields": {
-      "li_job_id": "4498131664",
-      "location_raw": "Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Field Sales & Marketing Associate",
-    "organization": "Stringz Technologies",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-07",
-    "country": "",
-    "city": "Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/field-sales-marketing-associate-at-stringz-technologies-4496485218",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-08T16:30:19.221Z",
-    "raw_fields": {
-      "li_job_id": "4496485218",
-      "location_raw": "Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Lead researcher Child Domestic Servitude in Ethiopia",
-    "organization": "Global Path Research and Analytics",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-08",
-    "country": "",
-    "city": "Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/lead-researcher-child-domestic-servitude-in-ethiopia-at-global-path-research-and-analytics-4499006301",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-08T16:30:19.225Z",
-    "raw_fields": {
-      "li_job_id": "4499006301",
-      "location_raw": "Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Analyst",
-    "organization": "Alkebulan Trade House",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-08",
-    "country": "",
-    "city": "Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/analyst-at-alkebulan-trade-house-4499828535",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-08T16:30:19.226Z",
-    "raw_fields": {
-      "li_job_id": "4499828535",
-      "location_raw": "Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Physiotherapist",
-    "organization": "Efoy Physiotherapy",
-    "description": "",
-    "deadline": null,
-    "published": "2026-12-08",
-    "country": "",
-    "city": "Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/physiotherapist-4499854993",
-    "source_domain": "linkedin.com",
-    "content_type": "job",
-    "scraped_at": "2026-12-08T16:30:19.226Z",
-    "raw_fields": {
-      "li_job_id": "4499854993",
-      "location_raw": "Addis Ababa, Ethiopia"
-    },
-    "_sourceId": "linkedin-ethiopia"
-  },
-  {
-    "title": "Senior Physiotherapist",
-    "organization": "Redat Medical Plaza",
     "description": "",
     "deadline": null,
     "published": "2026-12-05",
     "country": "",
     "city": "Addis Ababa, Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/senior-physiotherapist-at-redat-medical-plaza-4497726941",
+    "source_url": "https://et.linkedin.com/jobs/view/general-counsel-remote-at-canonical-4491067892",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-08T16:30:19.226Z",
+    "scraped_at": "2026-12-09T18:47:25.353Z",
     "raw_fields": {
-      "li_job_id": "4497726941",
+      "li_job_id": "4491067892",
       "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
     },
     "_sourceId": "linkedin-ethiopia"
   },
   {
-    "title": "Telemarketing Representative",
-    "organization": "eQUB",
+    "title": "statstiatian",
+    "organization": "BTS.COM",
     "description": "",
     "deadline": null,
-    "published": "2026-12-08",
+    "published": "2026-12-09",
     "country": "",
-    "city": "Addis Ababa, Ethiopia",
-    "source_url": "https://et.linkedin.com/jobs/view/telemarketing-representative-at-equb-4496469167",
+    "city": "Adama, Oromia Region, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/statstiatian-4499836120",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-08T16:30:19.227Z",
+    "scraped_at": "2026-12-09T18:47:25.356Z",
     "raw_fields": {
-      "li_job_id": "4496469167",
+      "li_job_id": "4499836120",
+      "location_raw": "Adama, Oromia Region, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Accounts Payable Accountant",
+    "organization": "Biku Talent",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-09",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/accounts-payable-accountant-at-biku-talent-4500283657",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-09T18:47:25.357Z",
+    "raw_fields": {
+      "li_job_id": "4500283657",
       "location_raw": "Addis Ababa, Ethiopia"
     },
     "_sourceId": "linkedin-ethiopia"
