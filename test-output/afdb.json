@@ -10,7 +10,7 @@
     "source_url": "https://afdb.jobs2web.com/search/?q=&sortColumn=sort_title&sortDirection=desc#hdrTitleButton",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-09T18:47:30.872Z",
+    "scraped_at": "2026-12-10T20:44:38.928Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -29,45 +29,7 @@
     "source_url": "https://afdb.jobs2web.com/search/?q=#reset",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-09T18:47:30.872Z",
-    "raw_fields": {
-      "region": "",
-      "category": "",
-      "contract_type": ""
-    },
-    "_sourceId": "afdb"
-  },
-  {
-    "title": "Senior Communications and Outreach Officer, BIRMSenior Communications and Outreach Officer, BIRM",
-    "organization": "African Development Bank (AfDB)",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://afdb.jobs2web.com/job/Abidjan-Senior-Communications-and-Outreach-Officer%2C-BIRM/1462099233/",
-    "source_domain": "afdb.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-09T18:47:30.873Z",
-    "raw_fields": {
-      "region": "",
-      "category": "",
-      "contract_type": ""
-    },
-    "_sourceId": "afdb"
-  },
-  {
-    "title": "Senior Case Management Officer, BIRMSenior Case Management Officer, BIRM",
-    "organization": "African Development Bank (AfDB)",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://afdb.jobs2web.com/job/Abidjan-Senior-Case-Management-Officer%2C-BIRM/1462068533/",
-    "source_domain": "afdb.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-09T18:47:30.873Z",
+    "scraped_at": "2026-12-10T20:44:38.928Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -86,7 +48,45 @@
     "source_url": "https://afdb.jobs2web.com/job/Abidjan-Division-Manager-Corporate-and-Finance-Audit-%28PAGL_1%29/1456369133/",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-09T18:47:30.873Z",
+    "scraped_at": "2026-12-10T20:44:38.928Z",
+    "raw_fields": {
+      "region": "",
+      "category": "",
+      "contract_type": ""
+    },
+    "_sourceId": "afdb"
+  },
+  {
+    "title": "Senior Communications and Outreach Officer, BIRMSenior Communications and Outreach Officer, BIRM",
+    "organization": "African Development Bank (AfDB)",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": null,
+    "source_url": "https://afdb.jobs2web.com/job/Abidjan-Senior-Communications-and-Outreach-Officer%2C-BIRM/1462099233/",
+    "source_domain": "afdb.org",
+    "content_type": "job",
+    "scraped_at": "2026-12-10T20:44:38.928Z",
+    "raw_fields": {
+      "region": "",
+      "category": "",
+      "contract_type": ""
+    },
+    "_sourceId": "afdb"
+  },
+  {
+    "title": "Senior Case Management Officer, BIRMSenior Case Management Officer, BIRM",
+    "organization": "African Development Bank (AfDB)",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": null,
+    "source_url": "https://afdb.jobs2web.com/job/Abidjan-Senior-Case-Management-Officer%2C-BIRM/1462068533/",
+    "source_domain": "afdb.org",
+    "content_type": "job",
+    "scraped_at": "2026-12-10T20:44:38.929Z",
     "raw_fields": {
       "region": "",
       "category": "",
