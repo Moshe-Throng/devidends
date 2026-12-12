@@ -10,7 +10,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Programme-de-stages/765006802/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-11T21:52:22.734Z"
+    "scraped_at": "2026-12-12T20:33:53.503Z"
   },
   {
     "title": "Internship Program Job Details",
@@ -23,20 +23,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Internship-Program/765006702/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-11T21:52:23.244Z"
-  },
-  {
-    "title": "Director, Information and Communication Job Details",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Director%2C-Information-and-Communication/1377817357/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-11T21:52:23.769Z"
+    "scraped_at": "2026-12-12T20:33:53.907Z"
   },
   {
     "title": "Directeur de l'Information et de la Communication Détails du poste",
@@ -49,6 +36,19 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Directeur-de-l'Information-et-de-la-Communication/1377817257/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-11T21:52:24.292Z"
+    "scraped_at": "2026-12-12T20:33:54.320Z"
+  },
+  {
+    "title": "Director, Information and Communication Job Details",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Director%2C-Information-and-Communication/1377817357/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-12T20:33:54.745Z"
   }
 ]
