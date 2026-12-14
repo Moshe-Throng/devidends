@@ -10,7 +10,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Programme-de-stages/765006802/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-13T19:50:36.000Z"
+    "scraped_at": "2026-12-14T22:15:42.115Z"
   },
   {
     "title": "Internship Program Job Details",
@@ -23,7 +23,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Internship-Program/765006702/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-13T19:50:36.409Z"
+    "scraped_at": "2026-12-14T22:15:42.768Z"
   },
   {
     "title": "Director, Information and Communication Job Details",
@@ -36,7 +36,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Director%2C-Information-and-Communication/1377817357/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-13T19:50:36.830Z"
+    "scraped_at": "2026-12-14T22:15:43.265Z"
   },
   {
     "title": "Directeur de l'Information et de la Communication Détails du poste",
@@ -49,6 +49,32 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Directeur-de-l'Information-et-de-la-Communication/1377817257/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-13T19:50:37.236Z"
+    "scraped_at": "2026-12-14T22:15:43.779Z"
+  },
+  {
+    "title": "Health Economist (Africa CDC) Job Details",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Health-Economist-%28Africa-CDC%29/1380072257/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-14T22:15:44.291Z"
+  },
+  {
+    "title": "Économiste de la santé 1 Détails du poste",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-%C3%89conomiste-de-la-sant%C3%A9-1/1380072357/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-14T22:15:46.796Z"
   }
 ]
