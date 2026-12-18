@@ -10,7 +10,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Programme-de-stages/765006802/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:39.614Z"
+    "scraped_at": "2026-12-18T11:06:17.385Z"
   },
   {
     "title": "Internship Program Job Details",
@@ -23,7 +23,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Internship-Program/765006702/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:40.157Z"
+    "scraped_at": "2026-12-18T11:06:17.800Z"
   },
   {
     "title": "Health Economist (Africa CDC) Job Details",
@@ -36,7 +36,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Health-Economist-%28Africa-CDC%29/1380072257/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:40.641Z"
+    "scraped_at": "2026-12-18T11:06:18.207Z"
   },
   {
     "title": "Économiste de la santé 1 Détails du poste",
@@ -49,7 +49,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-%C3%89conomiste-de-la-sant%C3%A9-1/1380072357/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:41.092Z"
+    "scraped_at": "2026-12-18T11:06:18.626Z"
   },
   {
     "title": "Recruitment Assistant (HRM) Job Details",
@@ -62,33 +62,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Recruitment-Assistant-%28HRM%29/1380199257/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:41.556Z"
-  },
-  {
-    "title": "Chargé des finances - Certification (ZLECAf) 1 Détails du poste",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Accra-Charg%C3%A9-des-finances-Certification-%28ZLECAf%29-1/1380226257/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:43.995Z"
-  },
-  {
-    "title": "Assistant au recrutement Détails du poste",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Assistant-au-recrutement/1380199357/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:44.423Z"
+    "scraped_at": "2026-12-18T11:06:19.021Z"
   },
   {
     "title": "Human Resources Officer (Recruitment) Job Details",
@@ -101,20 +75,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Human-Resources-Officer-%28Recruitment%29/1380197457/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:44.851Z"
-  },
-  {
-    "title": "Chargé des ressources humaines, spécialisé en recrutement Détails du poste",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Charg%C3%A9-des-ressources-humaines%2C-sp%C3%A9cialis%C3%A9-en-recrutement/1380197557/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:45.325Z"
+    "scraped_at": "2026-12-18T11:06:21.430Z"
   },
   {
     "title": "Finance Officer - Certification (AfCFTA) 1 Job Details",
@@ -127,7 +88,46 @@
     "source_url": "https://jobs.au.int/job/Accra-Finance-Officer-Certification-%28AfCFTA%29-1/1380226357/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:45.776Z"
+    "scraped_at": "2026-12-18T11:06:21.843Z"
+  },
+  {
+    "title": "Assistant au recrutement Détails du poste",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Assistant-au-recrutement/1380199357/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-18T11:06:22.250Z"
+  },
+  {
+    "title": "Chargé des finances - Certification (ZLECAf) 1 Détails du poste",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Accra-Charg%C3%A9-des-finances-Certification-%28ZLECAf%29-1/1380226257/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-18T11:06:22.639Z"
+  },
+  {
+    "title": "Chargé des ressources humaines, spécialisé en recrutement Détails du poste",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Charg%C3%A9-des-ressources-humaines%2C-sp%C3%A9cialis%C3%A9-en-recrutement/1380197557/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-18T11:06:23.028Z"
   },
   {
     "title": "Directeur de l'Information et de la Communication Détails du poste",
@@ -140,7 +140,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Directeur-de-l'Information-et-de-la-Communication/1377817257/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:48.193Z"
+    "scraped_at": "2026-12-18T11:06:25.464Z"
   },
   {
     "title": "Director, Information and Communication Job Details",
@@ -153,6 +153,32 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Director%2C-Information-and-Communication/1377817357/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-17T11:33:48.638Z"
+    "scraped_at": "2026-12-18T11:06:25.905Z"
+  },
+  {
+    "title": "Financial Review and Monitoring Officer Job Details",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Accra-Financial-Review-and-Monitoring-Officer/1380486157/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-18T11:06:26.294Z"
+  },
+  {
+    "title": "Charge(e) de l'examen et du suivi financier Détails du poste",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Accra-Charge%28e%29-de-l'examen-et-du-suivi-financier/1380486257/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-18T11:06:26.686Z"
   }
 ]
