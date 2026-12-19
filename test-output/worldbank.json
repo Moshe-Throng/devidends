@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-18T11:07:19.864Z",
-    "count": 16
+    "scraped_at": "2026-12-19T10:38:14.833Z",
+    "count": 14
   },
   "opportunities": [
     {
@@ -15,7 +15,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485810",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-18T11:05:43.899Z",
+      "scraped_at": "2026-12-19T10:36:45.244Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -36,7 +36,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485803",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-18T11:05:43.899Z",
+      "scraped_at": "2026-12-19T10:36:45.244Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -57,34 +57,13 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-18T11:05:43.899Z",
+      "scraped_at": "2026-12-19T10:36:45.244Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
         "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
         "project_id": "P180076",
         "bid_reference": "ET-SOM- RPCU-570307-CS-QCBS",
-        "sector": ""
-      }
-    },
-    {
-      "title": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II",
-      "organization": "World Bank",
-      "description": "Consultancy Services for Environmental and Social Compliance Audit of the Lowlands Livelihood Resilience Project Phase II\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Quality And Cost-Based Selection\n\nNotice Type: Request for Expression of Interest\n\nReference: ET-ILLD-563114-CS-QCBS\n\nContact: Addis Ababa",
-      "deadline": "2026-12-18",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485087",
-      "source_domain": "worldbank.org",
-      "content_type": "tender",
-      "scraped_at": "2026-12-18T11:05:43.899Z",
-      "raw_fields": {
-        "notice_type": "Request for Expression of Interest",
-        "procurement_method": "QCBS",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-ILLD-563114-CS-QCBS",
         "sector": ""
       }
     },
@@ -99,7 +78,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-18T11:05:43.899Z",
+      "scraped_at": "2026-12-19T10:36:45.244Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -120,7 +99,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487725",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-18T11:05:44.130Z",
+      "scraped_at": "2026-12-19T10:36:45.531Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -141,7 +120,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485925",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-18T11:05:44.130Z",
+      "scraped_at": "2026-12-19T10:36:45.531Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -162,7 +141,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485464",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-18T11:05:44.130Z",
+      "scraped_at": "2026-12-19T10:36:45.531Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -183,7 +162,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-18T11:05:44.130Z",
+      "scraped_at": "2026-12-19T10:36:45.531Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -204,7 +183,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485035",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-18T11:05:44.130Z",
+      "scraped_at": "2026-12-19T10:36:45.531Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -225,7 +204,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484841",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-18T11:05:44.130Z",
+      "scraped_at": "2026-12-19T10:36:45.531Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -246,7 +225,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484254",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-18T11:05:44.130Z",
+      "scraped_at": "2026-12-19T10:36:45.531Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -267,7 +246,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482815",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-18T11:05:44.130Z",
+      "scraped_at": "2026-12-19T10:36:45.531Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -288,34 +267,13 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482812",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-18T11:05:44.130Z",
+      "scraped_at": "2026-12-19T10:36:45.531Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
         "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
         "project_id": "P180076",
         "bid_reference": "ET-SOM- RPCU-570425-CW-RFB",
-        "sector": ""
-      }
-    },
-    {
-      "title": "Procurement of ICT Equipment (Smart Mobile Phones, Laptops, Desktop,Tablets Computers, UPS, Air Conditioners, Solar power system and Wi-Fi Dongles) for Digital Output Tracking System (DOTS) and for Digital Contract Farming Managament System (DCFMS).",
-      "organization": "World Bank",
-      "description": "Procurement of ICT Equipment (Smart Mobile Phones, Laptops, Desktop,Tablets Computers, UPS, Air Conditioners, Solar power system and Wi-Fi Dongles) for Digital Output Tracking System (DOTS) and for Digital Contract Farming Managament System (DCFMS).\n\nProject: Ethiopia Rural Connectivity to Support Food Security Program\n\nMethod: Request for Bids\n\nNotice Type: Invitation for Bids\n\nReference: ET-ATI-573877-GO-RFB\n\nContact: Agricultural Transformation Institu (ATI) Off Meskal Flower Road across Commercial Graduates Ass.\nAA",
-      "deadline": "2026-12-18",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481880",
-      "source_domain": "worldbank.org",
-      "content_type": "consulting",
-      "scraped_at": "2026-12-18T11:05:44.130Z",
-      "raw_fields": {
-        "notice_type": "Invitation for Bids",
-        "procurement_method": "Request for Bids",
-        "project_name": "Ethiopia Rural Connectivity to Support Food Security Program",
-        "project_id": "P176303",
-        "bid_reference": "ET-ATI-573877-GO-RFB",
         "sector": ""
       }
     },
@@ -330,7 +288,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480895",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-18T11:05:44.130Z",
+      "scraped_at": "2026-12-19T10:36:45.531Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
