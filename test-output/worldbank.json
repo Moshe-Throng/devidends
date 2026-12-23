@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-22T12:34:26.200Z",
-    "count": 13
+    "scraped_at": "2026-12-23T12:08:47.377Z",
+    "count": 11
   },
   "opportunities": [
     {
@@ -15,7 +15,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485810",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-22T12:32:15.810Z",
+      "scraped_at": "2026-12-23T12:06:53.643Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -36,7 +36,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485803",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-22T12:32:15.810Z",
+      "scraped_at": "2026-12-23T12:06:53.643Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -57,7 +57,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415",
       "source_domain": "worldbank.org",
       "content_type": "tender",
-      "scraped_at": "2026-12-22T12:32:15.810Z",
+      "scraped_at": "2026-12-23T12:06:53.643Z",
       "raw_fields": {
         "notice_type": "Request for Expression of Interest",
         "procurement_method": "QCBS",
@@ -78,7 +78,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487725",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-22T12:32:16.294Z",
+      "scraped_at": "2026-12-23T12:06:53.846Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -99,7 +99,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485925",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-22T12:32:16.294Z",
+      "scraped_at": "2026-12-23T12:06:53.846Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -120,7 +120,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485464",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-22T12:32:16.294Z",
+      "scraped_at": "2026-12-23T12:06:53.846Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -141,7 +141,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-22T12:32:16.294Z",
+      "scraped_at": "2026-12-23T12:06:53.846Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -162,7 +162,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485035",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-22T12:32:16.294Z",
+      "scraped_at": "2026-12-23T12:06:53.846Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -183,7 +183,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484841",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-22T12:32:16.294Z",
+      "scraped_at": "2026-12-23T12:06:53.846Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -204,55 +204,13 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484254",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-22T12:32:16.294Z",
+      "scraped_at": "2026-12-23T12:06:53.846Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
         "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
         "project_id": "P180076",
         "bid_reference": "ET-SOM- RPCU-570435-GO-RFB",
-        "sector": ""
-      }
-    },
-    {
-      "title": "Procurement for the Construction of three (3) Feed Stores for Hadagala,Jarti and Dekasuftu project woredas",
-      "organization": "World Bank",
-      "description": "Procurement for the Construction of three (3) Feed Stores for Hadagala,Jarti and Dekasuftu project woredas\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Request for Bids\n\nNotice Type: Invitation for Bids\n\nReference: ET-SOM- RPCU-570322-CW-RFB\n\nContact: Jigjiga, Ethiopia",
-      "deadline": "2026-12-22",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482815",
-      "source_domain": "worldbank.org",
-      "content_type": "consulting",
-      "scraped_at": "2026-12-22T12:32:16.294Z",
-      "raw_fields": {
-        "notice_type": "Invitation for Bids",
-        "procurement_method": "Request for Bids",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-SOM- RPCU-570322-CW-RFB",
-        "sector": ""
-      }
-    },
-    {
-      "title": "Procurement for the Construction of three (3) Primary Livestock Market Center for Salahad, Dunyar & Danod project woredas.",
-      "organization": "World Bank",
-      "description": "Procurement for the Construction of three (3) Primary Livestock Market Center for Salahad, Dunyar & Danod project woredas.\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Request for Bids\n\nNotice Type: Invitation for Bids\n\nReference: ET-SOM- RPCU-570425-CW-RFB\n\nContact: Jigjiga, Ethiopia",
-      "deadline": "2026-12-22",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482812",
-      "source_domain": "worldbank.org",
-      "content_type": "consulting",
-      "scraped_at": "2026-12-22T12:32:16.294Z",
-      "raw_fields": {
-        "notice_type": "Invitation for Bids",
-        "procurement_method": "Request for Bids",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-SOM- RPCU-570425-CW-RFB",
         "sector": ""
       }
     },
@@ -267,7 +225,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480895",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-22T12:32:16.294Z",
+      "scraped_at": "2026-12-23T12:06:53.846Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
