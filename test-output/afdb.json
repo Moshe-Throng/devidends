@@ -10,7 +10,7 @@
     "source_url": "https://afdb.jobs2web.com/search/?q=&sortColumn=sort_title&sortDirection=desc#hdrTitleButton",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:07:09.839Z",
+    "scraped_at": "2026-12-24T12:17:00.958Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -29,7 +29,7 @@
     "source_url": "https://afdb.jobs2web.com/search/?q=#reset",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:07:09.839Z",
+    "scraped_at": "2026-12-24T12:17:00.958Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -48,26 +48,7 @@
     "source_url": "https://afdb.jobs2web.com/job/Abidjan-Group-Chief-Risk-Officer%2C-PGRF/1467879033/",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:07:09.839Z",
-    "raw_fields": {
-      "region": "",
-      "category": "",
-      "contract_type": ""
-    },
-    "_sourceId": "afdb"
-  },
-  {
-    "title": "Secretary General, PSEGSecretary General, PSEG",
-    "organization": "African Development Bank (AfDB)",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://afdb.jobs2web.com/job/Abidjan-Secretary-General%2C-PSEG/1467860933/",
-    "source_domain": "afdb.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-23T12:07:09.839Z",
+    "scraped_at": "2026-12-24T12:17:00.958Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -86,7 +67,26 @@
     "source_url": "https://afdb.jobs2web.com/job/Abidjan-Chief-Partnerships-Officer%2C-PCPO/1467857933/",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:07:09.839Z",
+    "scraped_at": "2026-12-24T12:17:00.958Z",
+    "raw_fields": {
+      "region": "",
+      "category": "",
+      "contract_type": ""
+    },
+    "_sourceId": "afdb"
+  },
+  {
+    "title": "Secretary General, PSEGSecretary General, PSEG",
+    "organization": "African Development Bank (AfDB)",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": null,
+    "source_url": "https://afdb.jobs2web.com/job/Abidjan-Secretary-General%2C-PSEG/1467860933/",
+    "source_domain": "afdb.org",
+    "content_type": "job",
+    "scraped_at": "2026-12-24T12:17:00.959Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -105,7 +105,7 @@
     "source_url": "https://afdb.jobs2web.com/job/Abidjan-Division-Manager-Corporate-and-Finance-Audit-%28PAGL_1%29/1456369133/",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:07:09.839Z",
+    "scraped_at": "2026-12-24T12:17:00.959Z",
     "raw_fields": {
       "region": "",
       "category": "",

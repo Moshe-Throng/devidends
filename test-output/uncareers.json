@@ -1,25 +1,5 @@
 [
   {
-    "title": "Associate Humanitarian Affairs Officer, P2",
-    "organization": "Office for the Coordination of Humanitarian Affairs",
-    "description": "Org. Setting and Reporting The position is located in the Crisis Response Division (CRD), Office for the Coordination of Humanitarian Affairs (OCHA). OCHA is the part of the United Nations Secretariat responsible for bringing together humanitarian actors to ensure a coherent response to emergencies. OCHA also ensures there is a framework within which each actor can contribute to the overall response efforts. OCHA's mission is to mobilize and coordinate effective and principled humanitarian actio",
-    "deadline": "2027-01-21T04:59:59.000Z",
-    "published": "2026-12-22T05:00:00.000Z",
-    "country": "Ethiopia",
-    "city": "ADDIS ABABA",
-    "source_url": "https://careers.un.org/jobSearchDescription/290831?language=en",
-    "source_domain": "careers.un.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-23T12:08:05.646Z",
-    "raw_fields": {
-      "jobLevel": "P-2",
-      "categoryCode": "PD",
-      "jobCategory": "Professional and Higher Categories",
-      "jobFamily": "Humanitarian Affairs",
-      "jobNetwork": "Political, Peace and Humanitarian"
-    }
-  },
-  {
     "title": "ASSOCIATE FINANCE OFFICER (Temporary Job Opening), NOB",
     "organization": "Economic Commission for Africa",
     "description": "Org. Setting and Reporting ECA's mission is to deliver ideas and actions for an empowered and transformed Africa; informed by the 2030 Agenda and Agenda 2063. The mission is guided by ECA's five strategic directions which are advancing ECA's position as a premier knowledge institution that builds on its unique position and privilege to bring global solutions to the continent's problems and take local solutions to the continent; developing macroeconomic and structural policy options to accelerate",
@@ -30,13 +10,33 @@
     "source_url": "https://careers.un.org/jobSearchDescription/290670?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:08:05.646Z",
+    "scraped_at": "2026-12-24T12:17:38.976Z",
     "raw_fields": {
       "jobLevel": "NO-B",
       "categoryCode": "NPO",
       "jobCategory": "National Professional Officers",
       "jobFamily": "Finance",
       "jobNetwork": "Management and Administration"
+    }
+  },
+  {
+    "title": "Associate Humanitarian Affairs Officer, P2",
+    "organization": "Office for the Coordination of Humanitarian Affairs",
+    "description": "Org. Setting and Reporting The position is located in the Crisis Response Division (CRD), Office for the Coordination of Humanitarian Affairs (OCHA). OCHA is the part of the United Nations Secretariat responsible for bringing together humanitarian actors to ensure a coherent response to emergencies. OCHA also ensures there is a framework within which each actor can contribute to the overall response efforts. OCHA's mission is to mobilize and coordinate effective and principled humanitarian actio",
+    "deadline": "2027-01-21T04:59:59.000Z",
+    "published": "2026-12-22T05:00:00.000Z",
+    "country": "Ethiopia",
+    "city": "ADDIS ABABA",
+    "source_url": "https://careers.un.org/jobSearchDescription/290831?language=en",
+    "source_domain": "careers.un.org",
+    "content_type": "job",
+    "scraped_at": "2026-12-24T12:17:38.976Z",
+    "raw_fields": {
+      "jobLevel": "P-2",
+      "categoryCode": "PD",
+      "jobCategory": "Professional and Higher Categories",
+      "jobFamily": "Humanitarian Affairs",
+      "jobNetwork": "Political, Peace and Humanitarian"
     }
   },
   {
@@ -50,7 +50,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/289797?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:08:05.646Z",
+    "scraped_at": "2026-12-24T12:17:38.976Z",
     "raw_fields": {
       "jobLevel": "CON",
       "categoryCode": "CON",
@@ -70,7 +70,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/290679?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:08:05.646Z",
+    "scraped_at": "2026-12-24T12:17:38.976Z",
     "raw_fields": {
       "jobLevel": "CON",
       "categoryCode": "CON",
@@ -90,32 +90,12 @@
     "source_url": "https://careers.un.org/jobSearchDescription/290171?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:08:05.646Z",
+    "scraped_at": "2026-12-24T12:17:38.976Z",
     "raw_fields": {
       "jobLevel": "CON",
       "categoryCode": "CON",
       "jobCategory": "Affiliate Personnel – Consultants/Individual Contractors",
       "jobFamily": "",
-      "jobNetwork": ""
-    }
-  },
-  {
-    "title": "ACS/ Programme support and management",
-    "organization": "Economic Commission for Africa",
-    "description": "Result of Service The African Centre for Statistics is seeking an Individual Contractor to provide the necessary administrative support for the effective implementation of the Section’s work plans. The Individual Contractor will be responsible for ensuring that all administrative arrangements related to the preparation and organization of workshops, expert group meetings, ministerial conferences, and other related events are efficiently coordinated and implemented. The contractor will support th",
-    "deadline": "2026-12-24T04:59:59.000Z",
-    "published": "2026-12-17T05:00:00.000Z",
-    "country": "Ethiopia",
-    "city": "ADDIS ABABA",
-    "source_url": "https://careers.un.org/jobSearchDescription/289806?language=en",
-    "source_domain": "careers.un.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-23T12:08:05.646Z",
-    "raw_fields": {
-      "jobLevel": "CON",
-      "categoryCode": "CON",
-      "jobCategory": "Affiliate Personnel – Consultants/Individual Contractors",
-      "jobFamily": "Administration",
       "jobNetwork": ""
     }
   },
@@ -130,7 +110,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/289587?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:08:05.646Z",
+    "scraped_at": "2026-12-24T12:17:38.976Z",
     "raw_fields": {
       "jobLevel": "NO-B",
       "categoryCode": "NPO",
@@ -150,7 +130,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/290504?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:08:05.646Z",
+    "scraped_at": "2026-12-24T12:17:38.976Z",
     "raw_fields": {
       "jobLevel": "G-6",
       "categoryCode": "GS",
@@ -170,7 +150,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/289201?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:08:05.647Z",
+    "scraped_at": "2026-12-24T12:17:38.977Z",
     "raw_fields": {
       "jobLevel": "P-3",
       "categoryCode": "PD",
@@ -190,7 +170,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/289117?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:08:05.647Z",
+    "scraped_at": "2026-12-24T12:17:38.977Z",
     "raw_fields": {
       "jobLevel": "P-5",
       "categoryCode": "PD",
@@ -210,7 +190,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/288043?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-23T12:08:05.647Z",
+    "scraped_at": "2026-12-24T12:17:38.977Z",
     "raw_fields": {
       "jobLevel": "P-5",
       "categoryCode": "PD",
