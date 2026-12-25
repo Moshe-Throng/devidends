@@ -1,51 +1,9 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-24T12:18:17.995Z",
-    "count": 10
+    "scraped_at": "2026-12-25T12:03:22.701Z",
+    "count": 7
   },
   "opportunities": [
-    {
-      "title": "Consultancy Service to Conduct Mid Term Evaluation Survey (MTR) for LLRP-II",
-      "organization": "World Bank",
-      "description": "Consultancy Service to Conduct Mid Term Evaluation Survey (MTR) for LLRP-II\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Quality And Cost-Based Selection\n\nNotice Type: Request for Expression of Interest\n\nReference: ET-ILLD-571825-CS-QCBS\n\nContact: Addis Ababa",
-      "deadline": "2026-12-24",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485803",
-      "source_domain": "worldbank.org",
-      "content_type": "tender",
-      "scraped_at": "2026-12-24T12:16:36.279Z",
-      "raw_fields": {
-        "notice_type": "Request for Expression of Interest",
-        "procurement_method": "QCBS",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-ILLD-571825-CS-QCBS",
-        "sector": ""
-      }
-    },
-    {
-      "title": "Consultancy service for Feasibility Study & Detail Designs for Solar Powered Small-Scale Pumping Irrigation Scheme in Dolo bay,Dekasuftu,Mubarak, Jarti, Hadagalo,Elele and Adadle project Woredas",
-      "organization": "World Bank",
-      "description": "Consultancy service for Feasibility Study & Detail Designs for Solar Powered Small-Scale Pumping Irrigation Scheme in Dolo bay,Dekasuftu,Mubarak, Jarti, Hadagalo,Elele and Adadle project Woredas\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Quality And Cost-Based Selection\n\nNotice Type: Request for Expression of Interest\n\nReference: ET-SOM- RPCU-570307-CS-QCBS\n\nContact: Jigjiga, Ethiopia",
-      "deadline": "2026-12-24",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485415",
-      "source_domain": "worldbank.org",
-      "content_type": "tender",
-      "scraped_at": "2026-12-24T12:16:36.279Z",
-      "raw_fields": {
-        "notice_type": "Request for Expression of Interest",
-        "procurement_method": "QCBS",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-SOM- RPCU-570307-CS-QCBS",
-        "sector": ""
-      }
-    },
     {
       "title": "Procurement of Desktop and Laptop Computers",
       "organization": "World Bank",
@@ -57,7 +15,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487725",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-24T12:16:39.191Z",
+      "scraped_at": "2026-12-25T12:01:54.922Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -78,7 +36,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485925",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-24T12:16:39.192Z",
+      "scraped_at": "2026-12-25T12:01:54.922Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -99,7 +57,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485464",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-24T12:16:39.192Z",
+      "scraped_at": "2026-12-25T12:01:54.922Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -120,7 +78,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-24T12:16:39.192Z",
+      "scraped_at": "2026-12-25T12:01:54.922Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -141,34 +99,13 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485035",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-24T12:16:39.192Z",
+      "scraped_at": "2026-12-25T12:01:54.922Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
         "project_name": "Horn of Africa Initiative: Regional Economic Corridor Project (Addis-Djibouti Corridor)",
         "project_id": "P174485",
         "bid_reference": "ET-ERA-535706-GO-RFB",
-        "sector": ""
-      }
-    },
-    {
-      "title": "Supply of Hatchery Equipment with installation, commissioning and testing (Establishment of Poultry Multiplication Centre) in Somali and Amhara Regions",
-      "organization": "World Bank",
-      "description": "Supply of Hatchery Equipment with installation, commissioning and testing (Establishment of Poultry Multiplication Centre) in Somali and Amhara Regions\n\nProject: Development Response to Displacement Impacts Project in the Horn of Africa Phase II\n\nMethod: Request for Bids\n\nNotice Type: Invitation for Bids\n\nReference: ET-MOA-574512-GO-RFB\n\nContact: P.O.Box 62347Addis Ababa Ethiopia",
-      "deadline": "2026-12-24",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484841",
-      "source_domain": "worldbank.org",
-      "content_type": "consulting",
-      "scraped_at": "2026-12-24T12:16:39.192Z",
-      "raw_fields": {
-        "notice_type": "Invitation for Bids",
-        "procurement_method": "Request for Bids",
-        "project_name": "Development Response to Displacement Impacts Project in the Horn of Africa Phase II",
-        "project_id": "P178047",
-        "bid_reference": "ET-MOA-574512-GO-RFB",
         "sector": ""
       }
     },
@@ -183,7 +120,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484254",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-24T12:16:39.192Z",
+      "scraped_at": "2026-12-25T12:01:54.922Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -204,7 +141,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480895",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-24T12:16:39.192Z",
+      "scraped_at": "2026-12-25T12:01:54.922Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
