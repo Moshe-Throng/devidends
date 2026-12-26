@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-25T12:03:22.701Z",
+    "scraped_at": "2026-12-26T11:35:02.726Z",
     "count": 7
   },
   "opportunities": [
@@ -15,7 +15,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487725",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-25T12:01:54.922Z",
+      "scraped_at": "2026-12-26T11:33:31.671Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -36,7 +36,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485925",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-25T12:01:54.922Z",
+      "scraped_at": "2026-12-26T11:33:31.671Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -57,7 +57,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485464",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-25T12:01:54.922Z",
+      "scraped_at": "2026-12-26T11:33:31.671Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -78,7 +78,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-25T12:01:54.922Z",
+      "scraped_at": "2026-12-26T11:33:31.671Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -99,7 +99,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485035",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-25T12:01:54.922Z",
+      "scraped_at": "2026-12-26T11:33:31.671Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -120,7 +120,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484254",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-25T12:01:54.922Z",
+      "scraped_at": "2026-12-26T11:33:31.671Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -141,7 +141,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480895",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-25T12:01:54.922Z",
+      "scraped_at": "2026-12-26T11:33:31.671Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",

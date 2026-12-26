@@ -10,7 +10,7 @@
     "source_url": "https://reliefweb.int/node/4244383",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.396Z",
+    "scraped_at": "2026-12-26T11:33:31.248Z",
     "raw_fields": {
       "career_categories": [
         "Monitoring and Evaluation"
@@ -34,7 +34,7 @@
     "source_url": "https://reliefweb.int/node/4244380",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.396Z",
+    "scraped_at": "2026-12-26T11:33:31.248Z",
     "raw_fields": {
       "career_categories": [
         "Donor Relations/Grants Management"
@@ -56,7 +56,7 @@
     "source_url": "https://reliefweb.int/node/4244216",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.397Z",
+    "scraped_at": "2026-12-26T11:33:31.249Z",
     "raw_fields": {
       "career_categories": [
         "Human Resources"
@@ -78,7 +78,7 @@
     "source_url": "https://reliefweb.int/node/4244007",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.397Z",
+    "scraped_at": "2026-12-26T11:33:31.249Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -100,7 +100,7 @@
     "source_url": "https://reliefweb.int/node/4243794",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.397Z",
+    "scraped_at": "2026-12-26T11:33:31.249Z",
     "raw_fields": {
       "career_categories": [
         "Other"
@@ -124,7 +124,7 @@
     "source_url": "https://reliefweb.int/node/4243633",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.397Z",
+    "scraped_at": "2026-12-26T11:33:31.249Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -148,7 +148,7 @@
     "source_url": "https://reliefweb.int/node/4243514",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.397Z",
+    "scraped_at": "2026-12-26T11:33:31.249Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -172,7 +172,7 @@
     "source_url": "https://reliefweb.int/node/4243506",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.397Z",
+    "scraped_at": "2026-12-26T11:33:31.250Z",
     "raw_fields": {
       "career_categories": [
         "Administration/Finance"
@@ -194,7 +194,7 @@
     "source_url": "https://reliefweb.int/node/4243368",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.397Z",
+    "scraped_at": "2026-12-26T11:33:31.250Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -218,7 +218,7 @@
     "source_url": "https://reliefweb.int/node/4243350",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.398Z",
+    "scraped_at": "2026-12-26T11:33:31.250Z",
     "raw_fields": {
       "career_categories": [
         "Monitoring and Evaluation"
@@ -242,7 +242,7 @@
     "source_url": "https://reliefweb.int/node/4243301",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.398Z",
+    "scraped_at": "2026-12-26T11:33:31.250Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -266,7 +266,7 @@
     "source_url": "https://reliefweb.int/node/4242811",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.398Z",
+    "scraped_at": "2026-12-26T11:33:31.250Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -288,7 +288,7 @@
     "source_url": "https://reliefweb.int/node/4242456",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.398Z",
+    "scraped_at": "2026-12-26T11:33:31.251Z",
     "raw_fields": {
       "career_categories": [
         "Advocacy/Communications"
@@ -297,54 +297,6 @@
       "experience": "5-9 years",
       "languages": [],
       "work_type": "Job"
-    }
-  },
-  {
-    "title": "Child Protection Specialist",
-    "organization": "Global Path Research and Analytics",
-    "description": "Position Summary The Child Protection Specialist will provide technical expertise to ensure that all aspects of the study are conducted in accordance with international child protection standards and safeguarding principles. The specialist will support the development of ethical protocols, referral mechanisms, safeguarding procedures, and protection-sensitive research approaches for engaging children in domestic servitude. Key Responsibilities Provide technical guidance on child protection and safeguarding throughout the study. Support the development and review of research tools and interview protocols. Establish and oversee referral pathways for vulnerable children identified during data collection. Train field teams on child safeguarding, informed consent, confidentiality, and Do No Harm principles. Monitor compliance with ethical and child protection standards. Advise on risks, vulnerabilities, and protection concerns affecting children in domestic servitude. Contribute to data interpretation and report writing from a child protection perspective. Support stakeholder engagement with child protection actors and relevant government institutions. Qualifications and Experience Master's degree in Social Work, Child Protection, Psychology, Sociology, Human Rights, Law, or a related field. Minimum 7 years of professional experience in child protection programming, research, or policy. Demonstrated experience working with vulnerable children, trafficking survivors, or children in exploitative labor situations. Strong knowledge of Ethiopian child protection systems and legal frameworks. Experience supporting research involving children and sensitive topics. Knowledge of safeguarding standards, ethical research practices, and referral mechanisms. Excellent communication and report-writing skills. Fluency in English and Amharic is required. Desirable Qualifications Previous experience in child labor, trafficking, migration, or gender-based violence programs. Experience working with NGOs, UN agencies, research institutions, or government bodies in Ethiopia. Training or certification in child safeguarding and protection.\n\nHow to Apply: Interested candidates are invited to send their CV and application letter to **hr@globalpathresearch.com**",
-    "deadline": "2026-12-25T00:00:00+00:00",
-    "published": "2026-12-07T23:51:16+00:00",
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://reliefweb.int/node/4241657",
-    "source_domain": "reliefweb.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.398Z",
-    "raw_fields": {
-      "career_categories": [
-        "Program/Project Management"
-      ],
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "experience": "5-9 years",
-      "languages": [],
-      "work_type": "Job"
-    }
-  },
-  {
-    "title": "Lead researcher Child Domestic Servitude in Ethiopia",
-    "organization": "Global Path Research and Analytics",
-    "description": "The Lead researcher will provide overall scientific, technical, and operational leadership for a large-scale endline prevalence study on child domestic servitude in Addis Ababa, Ethiopia. The PI will lead and oversee quantitative and qualitative research activities, ensure compliance with ethical standards, supervise data collection and analysis, and lead the preparation of high-quality reports and presentations. Key Responsibilities Lead the overall design and implementation of the study. Oversee sampling design, methodology development, and research tools. Provide technical leadership on prevalence estimation and impact analysis. Ensure adherence to ethical and child safeguarding standards. Manage relationships with stakeholders, government agencies, and partners. Supervise fieldwork, data quality assurance, and data analysis. Lead report writing, dissemination, and validation workshops. Ensure timely delivery of all project outputs. Qualifications and Experience PhD or Master's degree in Public Health, Statistics, Demography, Economics, Social Sciences, or a related field. At least 10 years of experience leading large-scale research or evaluation studies. Demonstrated experience in population-based household surveys and prevalence studies. Strong expertise in quantitative research methods and advanced statistical analysis. Experience conducting research on child protection, child labor, trafficking, migration, or vulnerable populations. Proven experience managing multidisciplinary research teams. Strong report-writing and stakeholder engagement skills. Fluency in English is required; knowledge of Amharic is highly desirable.\n\nHow to Apply: Interested candidates are invited to send their CV and application letter to **hr@globalpathresearch.com**",
-    "deadline": "2026-12-25T00:00:00+00:00",
-    "published": "2026-12-07T23:48:16+00:00",
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://reliefweb.int/node/4241656",
-    "source_domain": "reliefweb.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.398Z",
-    "raw_fields": {
-      "career_categories": [
-        "Program/Project Management"
-      ],
-      "themes": [
-        "Protection and Human Rights"
-      ],
-      "experience": "5-9 years",
-      "languages": [],
-      "work_type": "Consultancy"
     }
   },
   {
@@ -358,7 +310,7 @@
     "source_url": "https://reliefweb.int/node/4241407",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.398Z",
+    "scraped_at": "2026-12-26T11:33:31.251Z",
     "raw_fields": {
       "career_categories": [
         "Donor Relations/Grants Management"
@@ -380,7 +332,7 @@
     "source_url": "https://reliefweb.int/node/4240825",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.399Z",
+    "scraped_at": "2026-12-26T11:33:31.251Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -404,7 +356,7 @@
     "source_url": "https://reliefweb.int/node/4240822",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.399Z",
+    "scraped_at": "2026-12-26T11:33:31.251Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -428,7 +380,7 @@
     "source_url": "https://reliefweb.int/node/4240450",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.399Z",
+    "scraped_at": "2026-12-26T11:33:31.251Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -452,7 +404,7 @@
     "source_url": "https://reliefweb.int/node/4235139",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.399Z",
+    "scraped_at": "2026-12-26T11:33:31.251Z",
     "raw_fields": {
       "career_categories": [
         "Other"
@@ -476,7 +428,7 @@
     "source_url": "https://reliefweb.int/node/4228424",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.399Z",
+    "scraped_at": "2026-12-26T11:33:31.252Z",
     "raw_fields": {
       "career_categories": [
         "Donor Relations/Grants Management"
@@ -498,7 +450,7 @@
     "source_url": "https://reliefweb.int/node/4203722",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-25T12:01:54.400Z",
+    "scraped_at": "2026-12-26T11:33:31.252Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
