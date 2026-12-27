@@ -2,7 +2,7 @@
   {
     "title": "Senior/Staff/Principal Engineer",
     "organization": "Canonical",
-    "description": "",
+    "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. This is a general track for Senior+ (Senior/Staff/Principal) Engineers in any team at Canonical. After the first round of interviews we will establish which teams might be an excellent fit, and progress your application with them. At Canonical a Senior+ Engineer is not only an outstanding software architect and coder, they also demonstrate the leadership qualities needed to rally a team or department to ship outstanding products. A Senior+ Engineer partners with other Engineering leaders (Managers, Directors, VPs) to take joint responsibility for outcomes at team, department and company level. We hire based on academic results and proven execution, and we select those with a passion for open-source software, innovation, and cutting-edge technology. In this role, you will make a significant contribution in Canonical's portfolio through high-quality code, technical leadership, team motivation and direction, exceptional design, and crisp documentation. As a Senior+ Engineer you'll drive the architecture, design and evolution of high-impact open source software. Our teams work at every level of the stack. From the kernel and system software at the core of Ubuntu through to major language runtimes and the bleeding-edge of cloud automation and distributed systems, you'll have the opportunity to work on complex but highly rewarding projects. Our teams also build the services which deliver Ubuntu to the world, on cloud, devices, servers and PCs. Additionally, this role will give you the opportunity to engage with the broader open-source community. We're looking for individuals who can help build a thriving community, contribute to a broad range of technologies, and ensure seamless software operations at scale. Location: we have remote opportunities for Senior Engineers in every time zone. The role entails Leading design and architecture of an impactful open source project Coding in Golang, Rust, Python, C/C++ or Typescript / React Collaborating proactively with a globally distributed team Mentoring, developing and advising colleagues in their career progression Displaying technical leadership in Canonical and our communities Debugging issues and producing high-quality code to fix them Contributing to technical documentation with the aim to make it the best of its kind Working from home with global travel twice annually for company events What we are looking for in you An exceptional academic track record from both high school and university Undergraduate degree in Computer Science or STEM, or a compelling narrative about your alternative path Drive and a track record of going above-and-beyond expectations Technical leadership as well as team motivation, direction and pace Deep experience with at least one of Go, Rust, Python or C Conscientiousness and detail orientation, with a focus on performance Excellent communication skills including professional written and spoken English Excellent interpersonal skills, curiosity, flexibility, and accountability Ability to travel twice a year, for company events up to two weeks each Nice-to-have skills Depending on your eventual team, you might also bring experience with Container technologies such as LXD, Docker and Kubernetes Highly concurrent, distributed systems Performance engineering – from kernel to web – benchmarks, optimization Software security – fuzzing, tabletop threat models, analysis, audit Build systems and toolchains, including for cross-compilation Public clouds or OpenStack Debian/Ubuntu packaging Systems programming or scalable web services Deep quality and test engineering Web or Flutter front-end experience REST and gRPC API experience SQL and NoSQL data store expertise What we offer you We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally. Distributed work environment with twice-yearly team sprints in person Personal learning and development budget",
     "deadline": null,
     "published": "2026-12-24",
     "country": "",
@@ -10,19 +10,19 @@
     "source_url": "https://et.linkedin.com/jobs/view/senior-staff-principal-engineer-at-canonical-4487864525",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.377Z",
+    "scraped_at": "2026-12-27T11:41:25.755Z",
     "raw_fields": {
       "li_job_id": "4487864525",
       "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
     },
-    "sector_norm": "Other",
+    "sector_norm": "IT & Technology",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
   },
   {
     "title": "Community Engineer (multiple roles and seniority levels)",
     "organization": "Canonical",
-    "description": "",
+    "description": "Our ambition is to set a standard of excellence when it comes to serving the open source ecosystem. This is your chance to be a part of that as a Community Engineer at Canonical . We are building community management at scale. We have multiple positions available, at different seniority levels. All applications and candidates are handled through this single entry point. To improve your chances of success in this application, read our advice on how to get a job at Canonical. The role of a Community Engineer The Community team at Canonical enables community leaders and participants to get things done, co-ordinating with Canonical teams and ensuring that community processes are efficient and well run. We don't do the work of the community, but we facilitate that work to ensure that energetic and ambitious community members with their own vision of open source can benefit from the work Canonical does and bring their own flavor of Ubuntu into being, to meet the needs and express the interests of their community. You will play a key role in designing, executing, and scaling initiatives that foster a thriving community. This is an exciting opportunity for a technically proficient person who is passionate about open source software, Linux, and sustainable community building. In this role, you will support community initiatives with your technical skills and strong organizational skills. You work hand in hand with developers to smooth processes and integrate community plans with Canonical plans for maximum impact. You can encourage and facilitate the creation of new technical projects that enhance the community contribution experience, and you represent community interests to Canonical teams. You will lead complex, multi-disciplinary programs from conception through launch, working closely with Developer Relations engineers, technical authors, product managers, marketing teams, engineering teams, and external partners. You will support and engage with volunteer developers in the Ubuntu community, addressing their concerns and helping them to create successful tools. You will help to ensure their success and the overall autonomy and sustainability of projects. You will provide the content and technical support to ensure the community stays engaged and informed. This will include regular blog and social media posts about community initiatives, events, accomplishments, and collaborative efforts between Canonical and the Ubuntu community. You will communicate effectively with developers and software engineers and represent not only the Ubuntu community but Canonical as a contributor to the wider Linux ecosystem. Our team attends conferences and expos, and talks about technical community projects and their development processes. Location : These are fully remote roles, open to candidates across the globe. What your day will look like Write high quality content to promote and support community initiatives Discuss ideas and collaborate on finding good solutions to community problems Work from home with global travel 2 to 4 weeks for internal and external events Potential opportunity to travel more if you wish Nurture community contributions to Ubuntu Engage with the Ubuntu community through Discourse, Matrix, social media, conferences, etc. Represent Ubuntu via speaking engagements at events and conferences Support the engagement by Canonical teams into the open source ecosystem What we are looking for in you You love technology and working with brilliant people You are curious, flexible, articulate, and accountable You value soft skills and are passionate, enterprising, thoughtful, and self-motivated You have experience with developer tools and open source projects You have a clear public record of accomplishments (talks, blog posts, GitHub, X, etc.) You have interest and experience with some of the following: Ubuntu Linux - kernel or userspace, DevOps, software development, testing and QA, package management, container technology You can work autonomously and assume full ownership of objectives as needed You can be flexible with your time and enjoy working with new technology in a fast-paced environment You are experienced working with open source communities and understand the workflow of volunteer contributors You have experience in (technical) program management and have excellent organizational, communication and interpersonal skills Additional Skills That You Might Also Bring Experience with community management Experience with Developer advocacy Experience as a software developer Examples of contributions to the Ubuntu Community Experience with contributing to open source projects What we offer colleagues We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We prov",
     "deadline": null,
     "published": "2026-12-23",
     "country": "",
@@ -30,19 +30,19 @@
     "source_url": "https://et.linkedin.com/jobs/view/community-engineer-multiple-roles-and-seniority-levels-at-canonical-4487861623",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.378Z",
+    "scraped_at": "2026-12-27T11:41:25.756Z",
     "raw_fields": {
       "li_job_id": "4487861623",
       "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
     },
-    "sector_norm": "Other",
+    "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
   },
   {
     "title": "Investment Manager",
     "organization": "People First Consult",
-    "description": "",
+    "description": "Job Brief People First Consult (PFC) is recruiting an Investment Manager on behalf of a confidential international client in the investment and impact-driven venture development industry. The successful candidate will lead the identification, assessment, development, and structuring of investment opportunities in Ethiopia. Working closely with internal teams and external stakeholders, the Investment Manager will transform promising business concepts into commercially viable and impactful ventures. About Our Client Our client is an impact-driven investment organisation focused on advancing sustainable economic development through commercially viable businesses across Africa. Its investments span agriculture, healthcare, construction, and tourism, with an emphasis on profitability, job creation, economic value addition, and building a sustainable private sector. Key Responsibilities 1. Investment Analysis Develop financial models, valuations, projections, and risk assessments to evaluate investment viability and commercial returns. Conduct financial and commercial due diligence to inform investment decisions. 2. Venture Development Identify and assess investment opportunities, market potential, competition, and business feasibility. Translate promising business concepts into commercially viable investment proposals. 3. Investment Execution Prepare investment proposals and present recommendations to senior leadership and the Investment Committee. Manage investment processes from opportunity assessment and due diligence through structuring, negotiations, and approval. 4. Stakeholder Engagement Build relationships with investors, government institutions, development partners, and other stakeholders. Collaborate with internal teams on venture development and impact assessment, including field visits as required. Qualifications And Experience Education Bachelor's degree in Finance, Economics, Business Administration, or a quantitative discipline, with a strong academic record. A relevant Master's degree (MBA/MSc) or CFA designation is highly desirable. Professional Experience 6–8 years of progressive experience in management consulting, investment analysis, private equity, venture capital, corporate finance, or venture building. Proven experience developing early-stage concepts into investment-ready proposals presented to Investment Committees or equivalent bodies. Experience with impact investors, development finance institutions (DFIs), or Africa-focused advisory firms is an advantage. Demonstrated experience working in sub-Saharan Africa. Ethiopia-Specific Requirements Deep understanding of Ethiopia's business environment, investment climate, and regulatory landscape. Established networks within Ethiopia's private sector, government, or financial institutions.",
     "deadline": null,
     "published": "2026-12-23",
     "country": "",
@@ -50,7 +50,7 @@
     "source_url": "https://et.linkedin.com/jobs/view/investment-manager-at-people-first-consult-4504691959",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.378Z",
+    "scraped_at": "2026-12-27T11:41:25.756Z",
     "raw_fields": {
       "li_job_id": "4504691959",
       "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
@@ -62,7 +62,7 @@
   {
     "title": "Tax Manager",
     "organization": "People First Consult",
-    "description": "",
+    "description": "Job Brief People First Consult (PFC) is recruiting an experienced Tax Manager on behalf of one of its confidential clients in Ethiopia. Reporting to the Corporate Finance Officer (CFO), the Tax Manager will lead the organization's tax function, ensuring compliance with applicable tax laws and regulations while optimizing tax positions and minimizing tax-related risks. The role encompasses tax planning, compliance, reporting, audit management, and risk mitigation. It also involves providing strategic tax advice to support business operations and investment decisions, while strengthening tax governance, internal controls, and overall tax management. About Our Client Our client is a well-established organization operating in Ethiopia’s manufacturing sector, with significant industrial operations. The company is committed to operational excellence, product quality, sustainable business practices, and contributing to the country’s economic development. As part of its continued efforts to strengthen tax governance, regulatory compliance, and financial efficiency, the organization is seeking an experienced and results-oriented Tax Manager to lead its tax function, optimize tax positions, and effectively manage tax-related risks. Key Responsibilities Oversee Group-wide tax planning, compliance, reporting, and timely settlement of tax obligations. Manage tax audits, assessments, disputes, and engagements with revenue authorities. Provide tax advice on business transactions, capital projects, procurement arrangements, and investment decisions. Oversee transfer pricing, tax accounting, reconciliations, and financial reporting. Strengthen tax policies, risk management, internal controls, and compliance across the Group. Lead, supervise, and develop the Tax Division team. Qualifications And Experience Master's degree in Accounting, Finance, or a related field with at least six (6) years of relevant experience; OR Bachelor's degree in the above fields with at least eight (8) years of relevant experience. Experience in tax management within a large industrial, manufacturing, or multi-entity organization is an advantage. Key Competencies Strong knowledge of Ethiopian tax laws and regulations. Expertise in VAT, income tax, withholding tax, customs duties, and transfer pricing. Strong analytical, audit management, and problem-solving skills. Leadership, communication, and stakeholder management skills. Integrity, attention to detail, and proficiency in ERP and accounting systems. Key Performance Indicators (KPIs) Timely and accurate tax filings and payments. Reduction of tax penalties, audit findings, and exposures. Effective tax audit and dispute resolution. Accuracy of tax reporting and reconciliations. Compliance across subsidiaries and team performance.",
     "deadline": null,
     "published": "2026-12-24",
     "country": "",
@@ -70,19 +70,19 @@
     "source_url": "https://et.linkedin.com/jobs/view/tax-manager-at-people-first-consult-4504995830",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.380Z",
+    "scraped_at": "2026-12-27T11:41:25.758Z",
     "raw_fields": {
       "li_job_id": "4504995830",
       "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
     },
-    "sector_norm": "Other",
+    "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
   },
   {
     "title": "ሲንየር አካውንታንት",
     "organization": "Miki Jobs",
-    "description": "",
+    "description": "ኤልዳሶል ትሬዲንግ ኃላ/የተ/የግ/ማህበር ባለው ክፍት የስራ ቦታ ሰራተኞችን በማወዳደር ለመቅጠር ይፈልጋል፡፡ ስለዚህ መስፈርቱን የምታሟሉ ተወዳዳሪዎች የማስረጃችሁን ኮፒ በማቅረብ ለመወዳደር መመዝገብ እንደምትችሉ እንገልፃለን፡፡ የስራ መደብ መጠርያ - ሲንየር አካውንታንት የሚፈለገው የሰራተኛ ብዛት - 01 /አንድ/ ፆታ - ሴት የሚያስፈልገው የትምህርት ደረጃ - ከታወቀ ዩኒቨርስቲ በአካውንቲንግ ዲግሪ መሰረታዊ የኮምፒተር እውቀት ያላትና ፒችትሪ አካውንቲንግ መስራት የምትችል የስራ ልምድ - በተገለፀው የስራ አይነት 5 (አምስት) አመትና ከዛ በላይ ልምድ ያላት በአስመጪ ድርጅት የሰራች ቢሆን ይመረጣል ችሎታ የአካውንቲንግ ሳይክልን በደንብ አጠናቃ የምታውቅ ማለትም Coding,Journalizing,Posting,Bank Reconcilation and Financial Statement ማዘጋጀት የስራው ሁኔታ - መደበኛ የስራ ሰዓት ደመወዝ - በስምምነት ተጨማሪ መስፈርት በቂ ዋስትና ማቅረብ የምትችል የትምህርት ማስረጃ ኦርጂናልና ኮፒ ተያይዞ መቅረብ አለበት የስራ ልምድ ማስረጃ ኦርጂናልና ኮፒ ተያይዞ መቅረብ አለበት",
     "deadline": null,
     "published": "2026-12-21",
     "country": "",
@@ -90,7 +90,7 @@
     "source_url": "https://et.linkedin.com/jobs/view/%E1%88%B2%E1%8A%95%E1%8B%A8%E1%88%AD-%E1%8A%A0%E1%8A%AB%E1%8B%8D%E1%8A%95%E1%89%B3%E1%8A%95%E1%89%B5-at-miki-jobs-4504083587",
     "source_domain": "linkedin.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.381Z",
+    "scraped_at": "2026-12-27T11:41:25.759Z",
     "raw_fields": {
       "li_job_id": "4504083587",
       "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
@@ -98,6 +98,826 @@
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
+  },
+  {
+    "title": "Salesperson",
+    "organization": "Jupiter Light and Cable",
+    "description": "Company Description Jupiter Light and Cable is a growing provider of lighting and cable products, serving a diverse range of residential, commercial, and industrial customers. The company focuses on delivering reliable, cost-effective solutions and building long-term relationships through attentive customer service. Team members collaborate closely to understand client needs and recommend appropriate products and services. Jupiter Light and Cable values integrity, accountability, and continuous improvement, offering a supportive environment for professional development. Role Description This is a full-time, on-site Salesperson role based in Addis Ababa, Ethiopia. The Salesperson will engage with walk-in and existing customers, identify their lighting and cable needs, and recommend suitable products and solutions. Daily responsibilities include managing the sales process from initial contact through order completion, preparing quotes, processing transactions, and maintaining accurate sales records. The role involves maintaining product knowledge, ensuring displays are well-organized, and collaborating with the inventory and operations teams to fulfill orders. The Salesperson will also follow up with clients, support basic after-sales service, and contribute to meeting individual and team sales targets. Qualifications Demonstrated sales and customer service skills, including active listening, needs assessment, and solution-based selling. Ability to build and maintain client relationships, follow up on leads, and work toward measurable sales goals. Strong communication and interpersonal skills, with the ability to explain technical product details in clear, simple language. Basic numeracy and computer literacy for handling pricing, billing, and record-keeping using point-of-sale or CRM tools. High level of reliability, professional conduct, and integrity in handling customer interactions and company resources. Ability to work on-site in Addis Ababa, adapt to a fast-paced environment, and collaborate effectively with colleagues. Prior experience in sales, retail, or distribution of electrical, lighting, or cable products is an advantage. Completion of secondary education; additional training or coursework in business, marketing, or a related field is beneficial.",
+    "deadline": null,
+    "published": "2026-12-26",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/salesperson-4506605588",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:25.759Z",
+    "raw_fields": {
+      "li_job_id": "4506605588",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Head of Risk, Eastern Africa",
+    "organization": "Visa",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-26",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/head-of-risk-eastern-africa-at-visa-4474156613",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:27.481Z",
+    "raw_fields": {
+      "li_job_id": "4474156613",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Director"
+  },
+  {
+    "title": "ሪሴፕሽን /እንግዳ ተቀባይ",
+    "organization": "Miki Jobs",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-21",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/%E1%88%AA%E1%88%B4%E1%8D%95%E1%88%BD%E1%8A%95-%E1%8A%A5%E1%8A%95%E1%8C%8D%E1%8B%B3-%E1%89%B0%E1%89%80%E1%89%A3%E1%8B%AD-at-miki-jobs-4503664823",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:27.481Z",
+    "raw_fields": {
+      "li_job_id": "4503664823",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Technology & Monitoring Lead",
+    "organization": "ekthar",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-25",
+    "country": "",
+    "city": "Oromia Region, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/technology-monitoring-lead-at-ekthar-4505240116",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:27.482Z",
+    "raw_fields": {
+      "li_job_id": "4505240116",
+      "location_raw": "Oromia Region, Ethiopia"
+    },
+    "sector_norm": "M&E",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Senior Program Officer - Research",
+    "organization": "Nutrition International",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-24",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-program-officer-research-at-nutrition-international-4506152483",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:27.482Z",
+    "raw_fields": {
+      "li_job_id": "4506152483",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "M&E",
+    "work_type_norm": "Full-time",
+    "seniority": "Senior"
+  },
+  {
+    "title": "Manager, Safeguarding Investigations",
+    "organization": "International Medical Corps",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-23",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/manager-safeguarding-investigations-at-international-medical-corps-4505628075",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:27.482Z",
+    "raw_fields": {
+      "li_job_id": "4505628075",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Protection & Human Rights",
+    "work_type_norm": "Full-time",
+    "seniority": "Manager"
+  },
+  {
+    "title": "Driver Mechanic",
+    "organization": "Save the Children International",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-21",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/driver-mechanic-at-save-the-children-international-4504848099",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:27.482Z",
+    "raw_fields": {
+      "li_job_id": "4504848099",
+      "location_raw": "Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Dean, Assistant professor of Commerce and Management studies",
+    "organization": "Raya University College of Business and Economics",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-21",
+    "country": "",
+    "city": "Mek'elē, Tigray, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/dean-assistant-professor-of-commerce-and-management-studies-at-raya-university-college-of-business-and-economics-4502888879",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:27.483Z",
+    "raw_fields": {
+      "li_job_id": "4502888879",
+      "location_raw": "Mek'elē, Tigray, Ethiopia"
+    },
+    "sector_norm": "Program/Project Management",
+    "work_type_norm": "Full-time",
+    "seniority": "Junior"
+  },
+  {
+    "title": "Conservation Scientist",
+    "organization": "Reneco International Wildlife Consultants LTD",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-21",
+    "country": "",
+    "city": "Region 14, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/conservation-scientist-at-reneco-international-wildlife-consultants-ltd-4503690217",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:27.483Z",
+    "raw_fields": {
+      "li_job_id": "4503690217",
+      "location_raw": "Region 14, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Environment",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Photographer / Audio-Visual Producer",
+    "organization": "International Committee of the Red Cross - ICRC",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-25",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/photographer-audio-visual-producer-at-international-committee-of-the-red-cross-icrc-4504254408",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:29.209Z",
+    "raw_fields": {
+      "li_job_id": "4504254408",
+      "location_raw": "Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Conservation Infrastructure & Construction Lead",
+    "organization": "ekthar",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-21",
+    "country": "",
+    "city": "Oromia Region, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/conservation-infrastructure-construction-lead-at-ekthar-4503675615",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:29.210Z",
+    "raw_fields": {
+      "li_job_id": "4503675615",
+      "location_raw": "Oromia Region, Ethiopia"
+    },
+    "sector_norm": "Environment",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Deputy Technical Lead, Digital Health",
+    "organization": "Palladium: Make It Possible",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-23",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/deputy-technical-lead-digital-health-at-palladium-make-it-possible-4505443239",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:29.210Z",
+    "raw_fields": {
+      "li_job_id": "4505443239",
+      "location_raw": "Ethiopia"
+    },
+    "sector_norm": "Health",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Account Officer",
+    "organization": "AIMA Electric Motor Vehicles Manufacturing PLC",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-26",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/account-officer-4506626054",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:29.210Z",
+    "raw_fields": {
+      "li_job_id": "4506626054",
+      "location_raw": "Ethiopia"
+    },
+    "sector_norm": "Program/Project Management",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Senior Manager, Child Protection & Ending Violence Against Children-(2 Year FTC)",
+    "organization": "Children's Investment Fund Foundation (CIFF)",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-23",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-manager-child-protection-ending-violence-against-children-2-year-ftc-at-children-s-investment-fund-foundation-ciff-4505923911",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:29.210Z",
+    "raw_fields": {
+      "li_job_id": "4505923911",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Protection & Human Rights",
+    "work_type_norm": "Full-time",
+    "seniority": "Manager"
+  },
+  {
+    "title": "Marketing Specialist",
+    "organization": "Fava Technologies",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-26",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/marketing-specialist-at-fava-technologies-4506620371",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:29.211Z",
+    "raw_fields": {
+      "li_job_id": "4506620371",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Senior"
+  },
+  {
+    "title": "Assistant Professor",
+    "organization": "wollega University",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-27",
+    "country": "",
+    "city": "Naqamte, Oromia Region, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/assistant-professor-at-wollega-university-4504721816",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:29.211Z",
+    "raw_fields": {
+      "li_job_id": "4504721816",
+      "location_raw": "Naqamte, Oromia Region, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Junior"
+  },
+  {
+    "title": "Assistant Manager",
+    "organization": "Jobless Inc.",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-27",
+    "country": "",
+    "city": "Woldia, Amhara Region, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/assistant-manager-at-jobless-inc-4504721893",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:29.212Z",
+    "raw_fields": {
+      "li_job_id": "4504721893",
+      "location_raw": "Woldia, Amhara Region, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Manager"
+  },
+  {
+    "title": "mass production of machine pertotype we need work shope owner",
+    "organization": "Goalward Engineering",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-25",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/mass-production-of-machine-pertotype-we-need-work-shope-owner-4504267771",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:29.212Z",
+    "raw_fields": {
+      "li_job_id": "4504267771",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Sales Intern",
+    "organization": "Ultimate Solutions Ethiopia",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-27",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/sales-intern-at-ultimate-solutions-ethiopia-4505525006",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:30.940Z",
+    "raw_fields": {
+      "li_job_id": "4505525006",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Junior"
+  },
+  {
+    "title": "1-2026 Extraordinary Call for Contributions for the EU Security and Defence Initiative Gulf of Guinea (EUSDI GoG)",
+    "organization": "EUBAM Libya",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-25",
+    "country": "",
+    "city": "Gog, Gambela Region, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/1-2026-extraordinary-call-for-contributions-for-the-eu-security-and-defence-initiative-gulf-of-guinea-eusdi-gog-at-eubam-libya-4506354346",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:30.941Z",
+    "raw_fields": {
+      "li_job_id": "4506354346",
+      "location_raw": "Gog, Gambela Region, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Senior Site Reliability Engineer",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-23",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-site-reliability-engineer-at-canonical-4487877046",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:30.941Z",
+    "raw_fields": {
+      "li_job_id": "4487877046",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Senior"
+  },
+  {
+    "title": "Senior Site Reliability / Gitops Engineer",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-23",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-site-reliability-gitops-engineer-at-canonical-4489935776",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:30.941Z",
+    "raw_fields": {
+      "li_job_id": "4489935776",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Senior"
+  },
+  {
+    "title": "Technical Author (multiple roles and seniority levels)",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-24",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/technical-author-multiple-roles-and-seniority-levels-at-canonical-4487873084",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:30.942Z",
+    "raw_fields": {
+      "li_job_id": "4487873084",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Senior Product Marketing Manager",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-24",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-product-marketing-manager-at-canonical-4489629873",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:30.942Z",
+    "raw_fields": {
+      "li_job_id": "4489629873",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Manager"
+  },
+  {
+    "title": "Senior Jira Administrator",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-24",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-jira-administrator-at-canonical-4489652027",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:30.942Z",
+    "raw_fields": {
+      "li_job_id": "4489652027",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Admin & Finance",
+    "work_type_norm": "Full-time",
+    "seniority": "Senior"
+  },
+  {
+    "title": "Manager of Enterprise Open Source Sales Team",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-22",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/manager-of-enterprise-open-source-sales-team-at-canonical-4489175789",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:30.943Z",
+    "raw_fields": {
+      "li_job_id": "4489175789",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Economic Development",
+    "work_type_norm": "Full-time",
+    "seniority": "Manager"
+  },
+  {
+    "title": "Senior Sales Operations Analyst",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-24",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489636347",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:32.662Z",
+    "raw_fields": {
+      "li_job_id": "4489636347",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Senior"
+  },
+  {
+    "title": "Partner Sales Director - IHV Alliances",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-22",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/partner-sales-director-ihv-alliances-at-canonical-4489172990",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:32.663Z",
+    "raw_fields": {
+      "li_job_id": "4489172990",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Senior Communications Manager - Analyst Relations",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-23",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-communications-manager-analyst-relations-at-canonical-4489634573",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:32.663Z",
+    "raw_fields": {
+      "li_job_id": "4489634573",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Communications",
+    "work_type_norm": "Full-time",
+    "seniority": "Manager"
+  },
+  {
+    "title": "Senior Design Researcher - User Science",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-24",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-design-researcher-user-science-at-canonical-4489635394",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:32.664Z",
+    "raw_fields": {
+      "li_job_id": "4489635394",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "M&E",
+    "work_type_norm": "Full-time",
+    "seniority": "Senior"
+  },
+  {
+    "title": "Senior Organisational Development Practitioner",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-23",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-organisational-development-practitioner-at-canonical-4489633431",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:32.664Z",
+    "raw_fields": {
+      "li_job_id": "4489633431",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Senior"
+  },
+  {
+    "title": "Logistics Coordinator (Ethiopia)",
+    "organization": "Last Mile Health",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-23",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/logistics-coordinator-ethiopia-at-last-mile-health-4501674471",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:34.358Z",
+    "raw_fields": {
+      "li_job_id": "4501674471",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Logistics & Supply Chain",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Human Resources and Administration Manager - Ethiopia",
+    "organization": "ReliefWeb",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-23",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/human-resources-and-administration-manager-ethiopia-at-reliefweb-4505986204",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:34.359Z",
+    "raw_fields": {
+      "li_job_id": "4505986204",
+      "location_raw": "Ethiopia"
+    },
+    "sector_norm": "Admin & Finance",
+    "work_type_norm": "Full-time",
+    "seniority": "Manager"
+  },
+  {
+    "title": "Director, Property Development & Operations - (2 Year FTC)",
+    "organization": "Children's Investment Fund Foundation (CIFF)",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-23",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/director-property-development-operations-2-year-ftc-at-children-s-investment-fund-foundation-ciff-4505940744",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:34.359Z",
+    "raw_fields": {
+      "li_job_id": "4505940744",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Conservation Infrastructure & Construction Lead",
+    "organization": "Reneco International Wildlife Consultants LTD",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-21",
+    "country": "",
+    "city": "Oromia Region, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/conservation-infrastructure-construction-lead-at-reneco-international-wildlife-consultants-ltd-4503662358",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:34.359Z",
+    "raw_fields": {
+      "li_job_id": "4503662358",
+      "location_raw": "Oromia Region, Ethiopia"
+    },
+    "sector_norm": "Environment",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Ethiopia Backcheck Team Coordinator",
+    "organization": "ReliefWeb",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-24",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/ethiopia-backcheck-team-coordinator-at-reliefweb-4506196473",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:34.360Z",
+    "raw_fields": {
+      "li_job_id": "4506196473",
+      "location_raw": "Ethiopia"
+    },
+    "sector_norm": "Program/Project Management",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Ethiopia Government Relations and Program Support Senior Officer",
+    "organization": "ReliefWeb",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-24",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/ethiopia-government-relations-and-program-support-senior-officer-at-reliefweb-4506193490",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:34.360Z",
+    "raw_fields": {
+      "li_job_id": "4506193490",
+      "location_raw": "Ethiopia"
+    },
+    "sector_norm": "Program/Project Management",
+    "work_type_norm": "Full-time",
+    "seniority": "Senior"
+  },
+  {
+    "title": "Regional Clinical Officer 3, REACH Malaria",
+    "organization": "PATH",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-22",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/regional-clinical-officer-3-reach-malaria-at-path-4359956150",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:34.360Z",
+    "raw_fields": {
+      "li_job_id": "4359956150",
+      "location_raw": "Ethiopia"
+    },
+    "sector_norm": "Health",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Senior Digital Health (DH) Advisor - Ethiopia",
+    "organization": "Palladium: Make It Possible",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-23",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-digital-health-dh-advisor-ethiopia-at-palladium-make-it-possible-4504834741",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:34.360Z",
+    "raw_fields": {
+      "li_job_id": "4504834741",
+      "location_raw": "Ethiopia"
+    },
+    "sector_norm": "Health",
+    "work_type_norm": "Full-time",
+    "seniority": "Senior"
+  },
+  {
+    "title": "Security Control Room Operation Assistant (Africa CDC)",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-21",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/security-control-room-operation-assistant-africa-cdc-at-african-union-4503100497",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:34.361Z",
+    "raw_fields": {
+      "li_job_id": "4503100497",
+      "location_raw": "Ethiopia"
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Junior"
+  },
+  {
+    "title": "Digital Systems and Data Analytics Specialist",
+    "organization": "World Vision",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-22",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/digital-systems-and-data-analytics-specialist-at-world-vision-4504850037",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:34.361Z",
+    "raw_fields": {
+      "li_job_id": "4504850037",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "sector_norm": "IT & Technology",
+    "work_type_norm": "Full-time",
+    "seniority": "Senior"
   },
   {
     "title": "Ethiopia Backcheck Team Coordinator",
@@ -110,7 +930,7 @@
     "source_url": "https://reliefweb.int/node/4244383",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.248Z",
+    "scraped_at": "2026-12-27T11:41:25.965Z",
     "raw_fields": {
       "career_categories": [
         "Monitoring and Evaluation"
@@ -137,7 +957,7 @@
     "source_url": "https://reliefweb.int/node/4244380",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.248Z",
+    "scraped_at": "2026-12-27T11:41:25.965Z",
     "raw_fields": {
       "career_categories": [
         "Donor Relations/Grants Management"
@@ -162,7 +982,7 @@
     "source_url": "https://reliefweb.int/node/4244216",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.249Z",
+    "scraped_at": "2026-12-27T11:41:25.966Z",
     "raw_fields": {
       "career_categories": [
         "Human Resources"
@@ -187,7 +1007,7 @@
     "source_url": "https://reliefweb.int/node/4244007",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.249Z",
+    "scraped_at": "2026-12-27T11:41:25.966Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -212,7 +1032,7 @@
     "source_url": "https://reliefweb.int/node/4243794",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.249Z",
+    "scraped_at": "2026-12-27T11:41:25.966Z",
     "raw_fields": {
       "career_categories": [
         "Other"
@@ -239,7 +1059,7 @@
     "source_url": "https://reliefweb.int/node/4243633",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.249Z",
+    "scraped_at": "2026-12-27T11:41:25.966Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -266,7 +1086,7 @@
     "source_url": "https://reliefweb.int/node/4243514",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.249Z",
+    "scraped_at": "2026-12-27T11:41:25.966Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -293,7 +1113,7 @@
     "source_url": "https://reliefweb.int/node/4243506",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.250Z",
+    "scraped_at": "2026-12-27T11:41:25.967Z",
     "raw_fields": {
       "career_categories": [
         "Administration/Finance"
@@ -318,7 +1138,7 @@
     "source_url": "https://reliefweb.int/node/4243368",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.250Z",
+    "scraped_at": "2026-12-27T11:41:25.967Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -345,7 +1165,7 @@
     "source_url": "https://reliefweb.int/node/4243350",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.250Z",
+    "scraped_at": "2026-12-27T11:41:25.967Z",
     "raw_fields": {
       "career_categories": [
         "Monitoring and Evaluation"
@@ -372,7 +1192,7 @@
     "source_url": "https://reliefweb.int/node/4243301",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.250Z",
+    "scraped_at": "2026-12-27T11:41:25.967Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -399,7 +1219,7 @@
     "source_url": "https://reliefweb.int/node/4242811",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.250Z",
+    "scraped_at": "2026-12-27T11:41:25.969Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -424,7 +1244,7 @@
     "source_url": "https://reliefweb.int/node/4242456",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.251Z",
+    "scraped_at": "2026-12-27T11:41:25.969Z",
     "raw_fields": {
       "career_categories": [
         "Advocacy/Communications"
@@ -449,7 +1269,7 @@
     "source_url": "https://reliefweb.int/node/4241407",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.251Z",
+    "scraped_at": "2026-12-27T11:41:25.969Z",
     "raw_fields": {
       "career_categories": [
         "Donor Relations/Grants Management"
@@ -474,7 +1294,7 @@
     "source_url": "https://reliefweb.int/node/4240825",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.251Z",
+    "scraped_at": "2026-12-27T11:41:25.969Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -501,7 +1321,7 @@
     "source_url": "https://reliefweb.int/node/4240822",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.251Z",
+    "scraped_at": "2026-12-27T11:41:25.970Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -528,7 +1348,7 @@
     "source_url": "https://reliefweb.int/node/4240450",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.251Z",
+    "scraped_at": "2026-12-27T11:41:25.970Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -555,7 +1375,7 @@
     "source_url": "https://reliefweb.int/node/4235139",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.251Z",
+    "scraped_at": "2026-12-27T11:41:25.970Z",
     "raw_fields": {
       "career_categories": [
         "Other"
@@ -582,7 +1402,7 @@
     "source_url": "https://reliefweb.int/node/4228424",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.252Z",
+    "scraped_at": "2026-12-27T11:41:25.970Z",
     "raw_fields": {
       "career_categories": [
         "Donor Relations/Grants Management"
@@ -607,7 +1427,7 @@
     "source_url": "https://reliefweb.int/node/4203722",
     "source_domain": "reliefweb.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:31.252Z",
+    "scraped_at": "2026-12-27T11:41:25.970Z",
     "raw_fields": {
       "career_categories": [
         "Program/Project Management"
@@ -632,7 +1452,7 @@
     "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487725",
     "source_domain": "worldbank.org",
     "content_type": "consulting",
-    "scraped_at": "2026-12-26T11:33:31.671Z",
+    "scraped_at": "2026-12-27T11:41:26.765Z",
     "raw_fields": {
       "notice_type": "Invitation for Bids",
       "procurement_method": "Request for Bids",
@@ -656,7 +1476,7 @@
     "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485925",
     "source_domain": "worldbank.org",
     "content_type": "consulting",
-    "scraped_at": "2026-12-26T11:33:31.671Z",
+    "scraped_at": "2026-12-27T11:41:26.765Z",
     "raw_fields": {
       "notice_type": "Invitation for Bids",
       "procurement_method": "Request for Bids",
@@ -680,7 +1500,7 @@
     "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485464",
     "source_domain": "worldbank.org",
     "content_type": "consulting",
-    "scraped_at": "2026-12-26T11:33:31.671Z",
+    "scraped_at": "2026-12-27T11:41:26.765Z",
     "raw_fields": {
       "notice_type": "Invitation for Bids",
       "procurement_method": "Request for Bids",
@@ -704,7 +1524,7 @@
     "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
     "source_domain": "worldbank.org",
     "content_type": "consulting",
-    "scraped_at": "2026-12-26T11:33:31.671Z",
+    "scraped_at": "2026-12-27T11:41:26.765Z",
     "raw_fields": {
       "notice_type": "Invitation for Bids",
       "procurement_method": "Request for Bids",
@@ -728,7 +1548,7 @@
     "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485035",
     "source_domain": "worldbank.org",
     "content_type": "consulting",
-    "scraped_at": "2026-12-26T11:33:31.671Z",
+    "scraped_at": "2026-12-27T11:41:26.765Z",
     "raw_fields": {
       "notice_type": "Invitation for Bids",
       "procurement_method": "Request for Bids",
@@ -752,7 +1572,7 @@
     "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484254",
     "source_domain": "worldbank.org",
     "content_type": "consulting",
-    "scraped_at": "2026-12-26T11:33:31.671Z",
+    "scraped_at": "2026-12-27T11:41:26.765Z",
     "raw_fields": {
       "notice_type": "Invitation for Bids",
       "procurement_method": "Request for Bids",
@@ -776,7 +1596,7 @@
     "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480895",
     "source_domain": "worldbank.org",
     "content_type": "consulting",
-    "scraped_at": "2026-12-26T11:33:31.671Z",
+    "scraped_at": "2026-12-27T11:41:26.765Z",
     "raw_fields": {
       "notice_type": "Invitation for Bids",
       "procurement_method": "Request for Bids",
@@ -800,7 +1620,7 @@
     "source_url": "https://jobs.jobvite.com/mercycorps/job/oNZcBfwj",
     "source_domain": "jobvite.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:33.329Z",
+    "scraped_at": "2026-12-27T11:41:36.805Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -816,7 +1636,7 @@
     "source_url": "https://oneacrefund.org/vacancies/?gh_jid=8462057",
     "source_domain": "greenhouse.io",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:33.974Z",
+    "scraped_at": "2026-12-27T11:41:37.916Z",
     "raw_fields": {
       "departments": "FAS - Financial Advisory Services"
     },
@@ -835,7 +1655,7 @@
     "source_url": "https://oneacrefund.org/vacancies/?gh_jid=7758033",
     "source_domain": "greenhouse.io",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:33.974Z",
+    "scraped_at": "2026-12-27T11:41:37.916Z",
     "raw_fields": {
       "departments": "TRE - Trees"
     },
@@ -854,7 +1674,7 @@
     "source_url": "https://oneacrefund.org/vacancies/?gh_jid=8492530",
     "source_domain": "greenhouse.io",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:33.975Z",
+    "scraped_at": "2026-12-27T11:41:37.916Z",
     "raw_fields": {
       "departments": "TRE - Trees"
     },
@@ -873,7 +1693,7 @@
     "source_url": "https://oneacrefund.org/vacancies/?gh_jid=8492387",
     "source_domain": "greenhouse.io",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:33.975Z",
+    "scraped_at": "2026-12-27T11:41:37.917Z",
     "raw_fields": {
       "departments": "TRE - Trees"
     },
@@ -892,7 +1712,7 @@
     "source_url": "https://oneacrefund.org/vacancies/?gh_jid=7760602",
     "source_domain": "greenhouse.io",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:33.975Z",
+    "scraped_at": "2026-12-27T11:41:37.917Z",
     "raw_fields": {
       "departments": "FAS - Financial Advisory Services"
     },
@@ -911,7 +1731,7 @@
     "source_url": "https://oneacrefund.org/vacancies/?gh_jid=8081464",
     "source_domain": "greenhouse.io",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:33.976Z",
+    "scraped_at": "2026-12-27T11:41:37.917Z",
     "raw_fields": {
       "departments": "DEV - Business Development"
     },
@@ -930,7 +1750,7 @@
     "source_url": "https://phg.tbe.taleo.net/phg01/ats/careers/v2/viewRequisition?org=VITASTRA&cws=37&rid=952",
     "source_domain": "phg.tbe.taleo.net",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:34.197Z",
+    "scraped_at": "2026-12-27T11:41:38.107Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -946,7 +1766,7 @@
     "source_url": "https://ilri.simplicant.com//ilri.simplicant.com/jobs/63156-postdoctoral-scientist-feed-and-forage-technologies-feed-expert/detail",
     "source_domain": "ilri.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:34.750Z",
+    "scraped_at": "2026-12-27T11:41:39.303Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -967,7 +1787,7 @@
     "source_url": "https://ilri.simplicant.com//ilri.simplicant.com/jobs/63157-postdoctoral-scientist-technology-transfers-and-scaling/detail",
     "source_domain": "ilri.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:34.750Z",
+    "scraped_at": "2026-12-27T11:41:39.303Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -988,7 +1808,7 @@
     "source_url": "https://ilri.simplicant.com//ilri.simplicant.com/jobs/63341-procurement-and-administrative-associate/detail",
     "source_domain": "ilri.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:34.750Z",
+    "scraped_at": "2026-12-27T11:41:39.304Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1009,7 +1829,7 @@
     "source_url": "https://ilri.simplicant.com//ilri.simplicant.com/jobs/63342-ranch-veterinary-officer/detail",
     "source_domain": "ilri.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:34.750Z",
+    "scraped_at": "2026-12-27T11:41:39.304Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1030,7 +1850,7 @@
     "source_url": "https://ilri.simplicant.com//ilri.simplicant.com/jobs/30501-ilri-internship/detail",
     "source_domain": "ilri.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:34.750Z",
+    "scraped_at": "2026-12-27T11:41:39.304Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1051,7 +1871,7 @@
     "source_url": "https://ilri.simplicant.com//ilri.simplicant.com/jobs/63332-senior-analyst-data-evidence-and-digital-analytics/detail",
     "source_domain": "ilri.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:34.750Z",
+    "scraped_at": "2026-12-27T11:41:39.304Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1072,7 +1892,7 @@
     "source_url": "https://ilri.simplicant.com//ilri.simplicant.com/jobs/63233-research-associate-iita/detail",
     "source_domain": "ilri.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:34.750Z",
+    "scraped_at": "2026-12-27T11:41:39.304Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1093,7 +1913,7 @@
     "source_url": "https://ilri.simplicant.com//ilri.simplicant.com/jobs/63348-senior-scientist-digital-agriculture/detail",
     "source_domain": "ilri.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:34.751Z",
+    "scraped_at": "2026-12-27T11:41:39.304Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1114,7 +1934,7 @@
     "source_url": "https://ilri.simplicant.com//ilri.simplicant.com/jobs/63347-business-development-and-partnership-manager/detail",
     "source_domain": "ilri.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:34.751Z",
+    "scraped_at": "2026-12-27T11:41:39.304Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1135,7 +1955,7 @@
     "source_url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Amharic%2C-Oromo-&-Tigrinya-Interpreter-33459/1442359633/",
     "source_domain": "icrc.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:36.187Z",
+    "scraped_at": "2026-12-27T11:41:47.258Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1156,7 +1976,7 @@
     "source_url": "https://careers.icrc.org/job/Addis-Abeba-%28ADD%29-Photographer-Audio-Visual-Producer-34696/1469221933/",
     "source_domain": "icrc.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:36.187Z",
+    "scraped_at": "2026-12-27T11:41:47.258Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1165,48 +1985,6 @@
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
-  },
-  {
-    "title": "Administrative Assistant 1 Administrative Assistant 1 Administrative Assistant 1",
-    "organization": "International Committee of the Red Cross (ICRC)",
-    "description": "What we do\nSince 1863, the International Committee of the Red Cross (ICRC) has worked to preserve human dignity and relieve suffering caused by war and armed violence.In collaboration with our Red Cross and Red Crescent partners around the world, we do everything we can to deliver life-saving aid, reconnect families and locate missing people – helping those who need it most, regardless of who they are and what side of the front line they are on.We engage with authorities and armed forces on all sides, often confidentially, pressing for access to detainees to improve their living conditions and urging compliance with international humanitarian law to protect non-combatants, including from digital threats.Purpose\n \nAdministrative Assistant 1 provides secretarial and/or administrative support.\n Relationships\n \n\nInternally, interacts with staff within the delegation or headquarters.\nExternally, interacts with commercial providers.\n\n Accountabilities & functional responsibilities\n \nOffice/Administrative tasks\n \n\nDrafting letters/NVs correspondence\nFacilitate travel arrangements, including flight booking for Management of the Delegation and external partners\nEnsure timely follow-up and processing of the Delegation’s invoices and related payments, in close collaboration with the Assistant & IM Officer.\nCoordinate and monitor flight arrangements and schedules for Delegation staff, visitors and external participants attending ICRC events, workshops and training sessions, in close liaison with the Welcome Department\nSupport information management, including maintaining and updating the contact database and the calendar of official receptions and functions attended by the management team.\nFacilitate accreditation to AU Summits and process individual access badges and vehicle passes for AU and UN premises.\nProvide orientation and briefings to staff on access procedures and movement within AU premises.\nSupport the planning and organization of seminars, training sessions and workshops, liaising with relevant internal and external stakeholders and service providers, and ensuring timely follow-up on related payments.\n\n \n Support tasks\n \n\nCreates and follow tickets to IT service desk and perform minor IT fixes with guidance from the ICT team, follow maintenance requests to Premises Department\nProcess Requisition Orders for the Delegation\nSupport ADD transport unit, handling pick-up and drop service to employees, visitors and participants to ICRC events, external meeting and official functions when necessary.\nIn coordination with Welcome, Processes and Handles high level visitors at the VIP lounge at airport and ensures smooth transfer to hotel and office\nFacilitate transport for external meetings\nInitiate and follow up the process of SR for purchase orders\nLogistical support and arrangement for all events organized by the delegation as well as jointly with partners\n\n Administrative and IM support \n \n\nIn the absence of the receptionist/Admin Assistant, welcomes visitors, provides them with basic information and directs them to the appropriate staff member.\n Answers and redirects incoming calls through MS Teams.\nTakes messages and transmits phone/teams’ messages to concerned colleagues.\nLiaise with security guards and coordinate the provision of tea and coffee for ADO staff and visitors.\nRegisters and updates the external contact list/Management Contact list for the HoD’s and DHODs’ interlocutors. Under the supervision of the AIMO, manages the delegation of internal and external contacts by means of ICRC supplied tools.\nReceives, scans and uploads all the incoming correspondence addressed to the delegation on the ADO Team Space (chrono in) and dispatches the original documents to the concerned person for their filing/archives.\nManages, in coordation with ADD Admin Assistant/Receptionist, the orders of the business cards for the Delegation staff members.\nEnsure stationary items availability and do the necessary follow up to maintain a complete stationary item all the time and when requested.\nEnsures a coherent attribution/ distribution of the incoming mail/ letters.\nAttributes in-coming electronic emails to the relevant persons/ departments from the ADO Team box for further action.\nApplies IM instructions and ensures compliance with procedures.\nIn the absence of the AIMO, support in making appointments for the management with internal and external partners upon request and keeps HoD, DHoD’s calendar updated.\nCarries out other secretarial tasks (for example, ordering supplies/ services and ensuring the required financial follow up, updating the organization charts and other lists used in the delegation and/ or ensuring that it’s done by the unit in charge for (HR).\nReplace and Support the Assistant and IM officer, s/he must work in coordination with the AIMO to fill in the gap.\nEDUCATION, EXPERIENCE AND COMPETENCIES REQUIRED\n \n\nDiploma or higher qualification in Business Administration, Office Management, Secretarial Studies, L",
-    "deadline": "Application deadline\n                \n                26/12/2026\n                \n            \n                \n                    Application deadline\n                \n                26/12/2026\n                \n            \n                \n                    Application deadline\n                \n                26/12/2026",
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://careers.icrc.org/job/Addis-Ua-%28ADO%29-Administrative-Assistant-1-34582/1467115233/",
-    "source_domain": "icrc.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:36.188Z",
-    "raw_fields": {
-      "region": "",
-      "category": "",
-      "contract_type": ""
-    },
-    "sector_norm": "Admin & Finance",
-    "work_type_norm": "Full-time",
-    "seniority": "Junior"
-  },
-  {
-    "title": "Political Adviser / Movement Cooperation Field Officer Political Adviser / Movement Cooperation Field Officer Political Adviser / Movement Cooperation Field Officer",
-    "organization": "International Committee of the Red Cross (ICRC)",
-    "description": "What we do\nSince 1863, the International Committee of the Red Cross (ICRC) has worked to preserve human dignity and relieve suffering caused by war and armed violence.In collaboration with our Red Cross and Red Crescent partners around the world, we do everything we can to deliver life-saving aid, reconnect families and locate missing people – helping those who need it most, regardless of who they are and what side of the front line they are on.We engage with authorities and armed forces on all sides, often confidentially, pressing for access to detainees to improve their living conditions and urging compliance with international humanitarian law to protect non-combatants, including from digital threats.Purpose\n \nThe Political Adviser / Movement Cooperation Officer  supports the Sub delegation in Bahir Dar within the ICRC mandate to protect and alleviate the suffering of conflict affected people in Ahmara region.\nAs Political Adviser, s/he advises on political developments and changes in the overall environment, conflict and security dynamics. S/he identifies, maintains and broadens a network of local and regional contacts and facilitates the management’s access to them. \nAs Movement Cooperation Officer, s/he contributes to developing and implementing the delegation's objectives for cooperation with the International Red Cross and Red Crescent Movement (the Movement) in line with the ICRC’s Movement policies and in consultation with the Ethiopian Red Cross Society (ERCS). S/he contributes to building positive relationships between the ICRC and other Movement components, particularly the ERCS through its regional branch in Amhara. to deliver his/her role, s/he regularly visits the different areas of Ahmara Region.\n Relationships\n \nPolitical Adviser \n \n\nInternally, interacts with the sub-structure’s management and other colleagues.\nExternally, interacts with a network of high-level local/regional contacts, such as authorities, non-state armed groups, security and armed forces, the civilian population, international organizations and non-governmental organizations, and with Red Cross Movement partners.\n\n \nMovement Cooperation Officer \n \n\nInternally, interacts with the Red Cross Movement Cooperation team and other staff who work with the NS.\nExternally, interacts with technical staff from operating and participating NSs.\n\n Accountabilities & functional responsibilities\n \nDelegation Specific Tasks\n \nPolitical Adviser (50% )\n \n\n\n\nAdvises management and staff on humanitarian and political issues, the conflict and security situation and contributes to defining the overall strategies of the sub-structure.\nActively identifies, establishes, maintains and develops a network of contacts within the local/regional authorities, security and armed forces, political opposition, civil society and International Red Cross and Red Crescent Movement and with any other influential stakeholders. Facilitates management’s access to them.\nProduce quality analytical products and forward-looking assessments on conflict dynamics, humanitarian developments, stakeholder evolution, and emerging trends relevant to the mandate, access, acceptance, and operational priorities.\nHolds briefings on the context and cultural sensitivities for the sub-structure’s staff and visitors.\nWrites reports, briefing notes and other required documentation to share the results of political, context and other analyses.\n\n\n\n Movement Cooperation Officer (50 %)\n \n\nAct as the ERCS-ICRC focal point in BAH, facilitating structured dialogue coordination between ERCS regional branches and the sub-delegation. In close consultation with the Addis-based Movement Cooperation Specialist, identify good practices and coordination gaps, propose pragmatic mechanisms to address them, document progress, and contribute to reporting.\nEstablish and maintain effective communication channels and networks; serve as the primary point of contact for ERCS-ICRC cooperation matters in BAH; and ensure timely, accurate information flow between relevant ERCS and ICRC structures.\nContributes to implementing the operational partnership between the ICRC and the NS by working closely with colleagues and the NS to develop joint procedures and partnership agreements; develops the partnership skills of the ICRC and Movement partners.\nIdentifies the NS’s strengths and weaknesses to better set strategy and objectives for capacity-building and clearly communicates them to colleagues (also communicates the NS’s specific auxiliary status to State authorities).\nTakes trips to the field to prepare and attend joint assessments and/or contribute to NS capacity-building.\nMaintains an open line of communication with NS technical staff on capacity-building needs and support.\nProvides support to the NS on legal and statutory matters.\nContributes to maintaining a constant overview of the Movement’s activities, capacity and affairs; contributes to organizing various Movement meetings; supports the Movement Cooperati",
-    "deadline": "Application deadline\n                \n                26/12/2026\n                \n            \n                \n                    Application deadline\n                \n                26/12/2026\n                \n            \n                \n                    Application deadline\n                \n                26/12/2026",
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://careers.icrc.org/job/Bahir-Dar-%28BAH%29-Political-Adviser-Movement-Cooperation-Field-Officer-34581/1467091833/",
-    "source_domain": "icrc.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:36.188Z",
-    "raw_fields": {
-      "region": "",
-      "category": "",
-      "contract_type": ""
-    },
-    "sector_norm": "Program/Project Management",
-    "work_type_norm": "Full-time",
-    "seniority": "Senior"
   },
   {
     "title": "Title Location Job Family",
@@ -1219,7 +1997,7 @@
     "source_url": "https://afdb.jobs2web.com/search/?q=&sortColumn=sort_title&sortDirection=desc#hdrTitleButton",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.225Z",
+    "scraped_at": "2026-12-27T11:41:50.632Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1240,28 +2018,7 @@
     "source_url": "https://afdb.jobs2web.com/search/?q=#reset",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.225Z",
-    "raw_fields": {
-      "region": "",
-      "category": "",
-      "contract_type": ""
-    },
-    "sector_norm": "Other",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
-  },
-  {
-    "title": "Secretary General, PSEGSecretary General, PSEG",
-    "organization": "African Development Bank (AfDB)",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://afdb.jobs2web.com/job/Abidjan-Secretary-General%2C-PSEG/1467860933/",
-    "source_domain": "afdb.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.225Z",
+    "scraped_at": "2026-12-27T11:41:50.632Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1282,7 +2039,7 @@
     "source_url": "https://afdb.jobs2web.com/job/Abidjan-Chief-Partnerships-Officer%2C-PCPO/1467857933/",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.225Z",
+    "scraped_at": "2026-12-27T11:41:50.632Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1291,6 +2048,27 @@
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Director"
+  },
+  {
+    "title": "Secretary General, PSEGSecretary General, PSEG",
+    "organization": "African Development Bank (AfDB)",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": null,
+    "source_url": "https://afdb.jobs2web.com/job/Abidjan-Secretary-General%2C-PSEG/1467860933/",
+    "source_domain": "afdb.org",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:41:50.633Z",
+    "raw_fields": {
+      "region": "",
+      "category": "",
+      "contract_type": ""
+    },
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
   },
   {
     "title": "Group Chief Risk Officer, PGRFGroup Chief Risk Officer, PGRF",
@@ -1303,7 +2081,7 @@
     "source_url": "https://afdb.jobs2web.com/job/Abidjan-Group-Chief-Risk-Officer%2C-PGRF/1467879033/",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.225Z",
+    "scraped_at": "2026-12-27T11:41:50.633Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1324,7 +2102,7 @@
     "source_url": "https://afdb.jobs2web.com/job/Abidjan-Division-Manager-Corporate-and-Finance-Audit-%28PAGL_1%29/1456369133/",
     "source_domain": "afdb.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.226Z",
+    "scraped_at": "2026-12-27T11:41:50.633Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1345,7 +2123,7 @@
     "source_url": "https://www.cowater.com/jobs/labour-relations-and-discipline-management-advisor/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.411Z",
+    "scraped_at": "2026-12-27T11:41:50.854Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1366,7 +2144,7 @@
     "source_url": "https://www.cowater.com/jobs/key-expert-1-team-leader-expert-principal-1-chef-dequipe/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.412Z",
+    "scraped_at": "2026-12-27T11:41:50.855Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1387,7 +2165,7 @@
     "source_url": "https://www.cowater.com/jobs/project-formulation-appraisal-review-specialists-danida/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.412Z",
+    "scraped_at": "2026-12-27T11:41:50.855Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1408,7 +2186,7 @@
     "source_url": "https://www.cowater.com/jobs/senior-business-development-manager/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.412Z",
+    "scraped_at": "2026-12-27T11:41:50.855Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1429,7 +2207,7 @@
     "source_url": "https://www.cowater.com/jobs/social-protection-and-local-governance-adviser/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.412Z",
+    "scraped_at": "2026-12-27T11:41:50.855Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1450,7 +2228,7 @@
     "source_url": "https://www.cowater.com/jobs/call-for-trade-wto-experts-fcdo-strengthening-the-global-trading-system/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.412Z",
+    "scraped_at": "2026-12-27T11:41:50.855Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1471,7 +2249,7 @@
     "source_url": "https://www.cowater.com/jobs/financial-sector-lead/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.412Z",
+    "scraped_at": "2026-12-27T11:41:50.855Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1492,7 +2270,7 @@
     "source_url": "https://www.cowater.com/jobs/economist-trade-investment/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.412Z",
+    "scraped_at": "2026-12-27T11:41:50.856Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1513,7 +2291,7 @@
     "source_url": "https://www.cowater.com/jobs/research-analyst-labour-and-skills/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.412Z",
+    "scraped_at": "2026-12-27T11:41:50.856Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1534,7 +2312,7 @@
     "source_url": "https://www.cowater.com/jobs/adviser-business-process-improvements-and-data-analytics/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.413Z",
+    "scraped_at": "2026-12-27T11:41:50.856Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1555,7 +2333,7 @@
     "source_url": "https://www.cowater.com/jobs/green-trade-expert-implications-and-opportunities-for-mozambique/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.413Z",
+    "scraped_at": "2026-12-27T11:41:50.856Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1576,7 +2354,7 @@
     "source_url": "https://www.cowater.com/jobs/gender-and-community-mobilisation-specialist/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.413Z",
+    "scraped_at": "2026-12-27T11:41:50.856Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1597,7 +2375,7 @@
     "source_url": "https://www.cowater.com/jobs/senior-technical-and-monitoring-evaluation-and-learning-mel-coordinator/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.413Z",
+    "scraped_at": "2026-12-27T11:41:50.856Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1618,7 +2396,7 @@
     "source_url": "https://www.cowater.com/jobs/regional-portfolio-director-apac-2/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.413Z",
+    "scraped_at": "2026-12-27T11:41:50.857Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1639,7 +2417,7 @@
     "source_url": "https://www.cowater.com/jobs/data-analyst-government-budget-data-2/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.413Z",
+    "scraped_at": "2026-12-27T11:41:50.857Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1660,7 +2438,7 @@
     "source_url": "https://www.cowater.com/jobs/adviser-organisational-transformation-and-human-capacity-planning-2/",
     "source_domain": "cowater.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:39.414Z",
+    "scraped_at": "2026-12-27T11:41:50.857Z",
     "raw_fields": {
       "region": "",
       "category": "",
@@ -1681,7 +2459,7 @@
     "source_url": "https://unjobs.org/vacancies/1798279737946",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -1697,7 +2475,7 @@
     "source_url": "https://unjobs.org/vacancies/1798261336976",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -1713,7 +2491,7 @@
     "source_url": "https://unjobs.org/vacancies/1798261329223",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -1729,7 +2507,7 @@
     "source_url": "https://unjobs.org/vacancies/1798261305626",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -1745,7 +2523,7 @@
     "source_url": "https://unjobs.org/vacancies/1798261305364",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Communications",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -1761,7 +2539,7 @@
     "source_url": "https://unjobs.org/vacancies/1798261305082",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Communications",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -1777,7 +2555,7 @@
     "source_url": "https://unjobs.org/vacancies/1798261304583",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Junior"
@@ -1793,7 +2571,7 @@
     "source_url": "https://unjobs.org/vacancies/1798261304160",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Education",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -1809,7 +2587,7 @@
     "source_url": "https://unjobs.org/vacancies/1798193097512",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -1825,7 +2603,7 @@
     "source_url": "https://unjobs.org/vacancies/1798174884721",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Director"
@@ -1841,7 +2619,7 @@
     "source_url": "https://unjobs.org/vacancies/1798175031380",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "M&E",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -1857,7 +2635,7 @@
     "source_url": "https://unjobs.org/vacancies/1798174903134",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -1873,7 +2651,7 @@
     "source_url": "https://unjobs.org/vacancies/1798135244732",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -1889,7 +2667,7 @@
     "source_url": "https://unjobs.org/vacancies/1798108778926",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -1905,7 +2683,7 @@
     "source_url": "https://unjobs.org/vacancies/1798108686263",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Director"
@@ -1921,7 +2699,7 @@
     "source_url": "https://unjobs.org/vacancies/1798088522605",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Junior"
@@ -1937,7 +2715,7 @@
     "source_url": "https://unjobs.org/vacancies/1798088646494",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -1953,7 +2731,7 @@
     "source_url": "https://unjobs.org/vacancies/1798088547533",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Protection & Human Rights",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -1969,7 +2747,7 @@
     "source_url": "https://unjobs.org/vacancies/1798088546378",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -1985,7 +2763,7 @@
     "source_url": "https://unjobs.org/vacancies/1798088547078",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "IT & Technology",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -2001,7 +2779,7 @@
     "source_url": "https://unjobs.org/vacancies/1798088516274",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2017,7 +2795,7 @@
     "source_url": "https://unjobs.org/vacancies/1797915660458",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -2033,7 +2811,7 @@
     "source_url": "https://unjobs.org/vacancies/1797915685676",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2049,7 +2827,7 @@
     "source_url": "https://unjobs.org/vacancies/1798045251773",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -2065,7 +2843,7 @@
     "source_url": "https://unjobs.org/vacancies/1798002097996",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:58.805Z",
+    "scraped_at": "2026-12-27T11:42:04.444Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2081,7 +2859,7 @@
     "source_url": "https://unjobs.org/vacancies/1798002126487",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Logistics & Supply Chain",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2097,7 +2875,7 @@
     "source_url": "https://unjobs.org/vacancies/1798002126060",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2113,7 +2891,7 @@
     "source_url": "https://unjobs.org/vacancies/1798002128314",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -2129,7 +2907,7 @@
     "source_url": "https://unjobs.org/vacancies/1798002127365",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -2145,7 +2923,7 @@
     "source_url": "https://unjobs.org/vacancies/1797984053344",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2161,7 +2939,7 @@
     "source_url": "https://unjobs.org/vacancies/1797962446996",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2177,26 +2955,10 @@
     "source_url": "https://unjobs.org/vacancies/1797958848159",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
-  },
-  {
-    "title": "Senior TSFP Technical Facilitator",
-    "organization": "Plan International",
-    "description": "",
-    "deadline": "2026-12-22T05:08:56Z",
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://unjobs.org/vacancies/1797915714561",
-    "source_domain": "unjobs.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
-    "sector_norm": "Other",
-    "work_type_norm": "Full-time",
-    "seniority": "Senior"
   },
   {
     "title": "Water Sanitation and Hygiene (WASH) Technical Support Consultant, Addis Ababa",
@@ -2209,26 +2971,10 @@
     "source_url": "https://unjobs.org/vacancies/1797915711778",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "WASH",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
-  },
-  {
-    "title": "Nutrition Assistant/Measurer",
-    "organization": "Plan International",
-    "description": "",
-    "deadline": "2026-12-22T05:08:13Z",
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://unjobs.org/vacancies/1797915710203",
-    "source_domain": "unjobs.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
-    "sector_norm": "Health",
-    "work_type_norm": "Full-time",
-    "seniority": "Junior"
   },
   {
     "title": "Programme Specialist – Systems Transformation and Innovation [Open to Tier 0, 1 & 2 applicants], Addis Ababa",
@@ -2241,42 +2987,10 @@
     "source_url": "https://unjobs.org/vacancies/1797868848716",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
-  },
-  {
-    "title": "Administrative Assistant 1, Addis Ababa",
-    "organization": "ICRC - International Committee of the Red Cross",
-    "description": "",
-    "deadline": "2026-12-20T08:11:42Z",
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://unjobs.org/vacancies/1797656523719",
-    "source_domain": "unjobs.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
-    "sector_norm": "Admin & Finance",
-    "work_type_norm": "Full-time",
-    "seniority": "Junior"
-  },
-  {
-    "title": "International Consultant – Country Health Financing Analytics, Addis Ababa",
-    "organization": "UNECA - Economic Commission for Africa",
-    "description": "",
-    "deadline": "2026-12-20T06:01:04Z",
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://unjobs.org/vacancies/1797746451262",
-    "source_domain": "unjobs.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
-    "sector_norm": "Health",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
   },
   {
     "title": "Impact Manager, Addis Ababa",
@@ -2289,7 +3003,7 @@
     "source_url": "https://unjobs.org/vacancies/1797743060752",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -2305,7 +3019,7 @@
     "source_url": "https://unjobs.org/vacancies/1797743060107",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2321,7 +3035,7 @@
     "source_url": "https://unjobs.org/vacancies/1797656534583",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "M&E",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -2337,7 +3051,7 @@
     "source_url": "https://unjobs.org/vacancies/1797656527261",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2353,7 +3067,7 @@
     "source_url": "https://unjobs.org/vacancies/1797656514074",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -2369,7 +3083,7 @@
     "source_url": "https://unjobs.org/vacancies/1797656513615",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "IT & Technology",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2385,7 +3099,7 @@
     "source_url": "https://unjobs.org/vacancies/1797619229952",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -2401,7 +3115,7 @@
     "source_url": "https://unjobs.org/vacancies/1797619236702",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -2417,7 +3131,7 @@
     "source_url": "https://unjobs.org/vacancies/1797619241805",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Education",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2433,7 +3147,7 @@
     "source_url": "https://unjobs.org/vacancies/1797619247171",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -2449,7 +3163,7 @@
     "source_url": "https://unjobs.org/vacancies/1797624037472",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -2465,7 +3179,7 @@
     "source_url": "https://unjobs.org/vacancies/1797624090397",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.662Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Legal",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2481,7 +3195,7 @@
     "source_url": "https://unjobs.org/vacancies/1797624095615",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2497,7 +3211,7 @@
     "source_url": "https://unjobs.org/vacancies/1797613248303",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Environment",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -2513,7 +3227,7 @@
     "source_url": "https://unjobs.org/vacancies/1797445260316",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2529,7 +3243,7 @@
     "source_url": "https://unjobs.org/vacancies/1797570105689",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:11.243Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2545,7 +3259,7 @@
     "source_url": "https://unjobs.org/vacancies/1797570112954",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2561,24 +3275,8 @@
     "source_url": "https://unjobs.org/vacancies/1797570141558",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Other",
-    "work_type_norm": "Full-time",
-    "seniority": "Senior"
-  },
-  {
-    "title": "Political Adviser / Movement Cooperation Field Officer, Bahir Dar, Ethiopia",
-    "organization": "ICRC - International Committee of the Red Cross",
-    "description": "",
-    "deadline": "2026-12-18T05:05:16Z",
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://unjobs.org/vacancies/1797570114140",
-    "source_domain": "unjobs.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
-    "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
   },
@@ -2593,7 +3291,7 @@
     "source_url": "https://unjobs.org/vacancies/1797570104756",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -2609,7 +3307,7 @@
     "source_url": "https://unjobs.org/vacancies/1796320846099",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Junior"
@@ -2625,7 +3323,7 @@
     "source_url": "https://unjobs.org/vacancies/1797532827365",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Logistics & Supply Chain",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2641,7 +3339,7 @@
     "source_url": "https://unjobs.org/vacancies/1797532833938",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "HR",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2657,7 +3355,7 @@
     "source_url": "https://unjobs.org/vacancies/1797508845657",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Logistics & Supply Chain",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2673,7 +3371,7 @@
     "source_url": "https://unjobs.org/vacancies/1797508801913",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Director"
@@ -2689,7 +3387,7 @@
     "source_url": "https://unjobs.org/vacancies/1797494441971",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "M&E",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2705,7 +3403,7 @@
     "source_url": "https://unjobs.org/vacancies/1797445257126",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2721,7 +3419,7 @@
     "source_url": "https://unjobs.org/vacancies/1797444052464",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Junior"
@@ -2737,7 +3435,7 @@
     "source_url": "https://unjobs.org/vacancies/1797440449731",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Director"
@@ -2753,7 +3451,7 @@
     "source_url": "https://unjobs.org/vacancies/1797440437734",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2769,7 +3467,7 @@
     "source_url": "https://unjobs.org/vacancies/1797397432854",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2785,7 +3483,7 @@
     "source_url": "https://unjobs.org/vacancies/1797397298350",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2801,7 +3499,7 @@
     "source_url": "https://unjobs.org/vacancies/1797397265480",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2817,7 +3515,7 @@
     "source_url": "https://unjobs.org/vacancies/1797273554501",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -2833,7 +3531,7 @@
     "source_url": "https://unjobs.org/vacancies/1797273560633",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "IT & Technology",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2849,7 +3547,7 @@
     "source_url": "https://unjobs.org/vacancies/1797273565494",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2865,7 +3563,7 @@
     "source_url": "https://unjobs.org/vacancies/1797273570194",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:10.901Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -2881,7 +3579,7 @@
     "source_url": "https://unjobs.org/vacancies/1797273575261",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2897,7 +3595,7 @@
     "source_url": "https://unjobs.org/vacancies/1797273579911",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2913,7 +3611,7 @@
     "source_url": "https://unjobs.org/vacancies/1797165924363",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -2929,7 +3627,7 @@
     "source_url": "https://unjobs.org/vacancies/1797165884495",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -2945,7 +3643,7 @@
     "source_url": "https://unjobs.org/vacancies/1797051685409",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:17.855Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2961,7 +3659,7 @@
     "source_url": "https://unjobs.org/vacancies/1796926878552",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -2977,7 +3675,7 @@
     "source_url": "https://unjobs.org/vacancies/1796965262828",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -2993,7 +3691,7 @@
     "source_url": "https://unjobs.org/vacancies/1796965262972",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3009,7 +3707,7 @@
     "source_url": "https://unjobs.org/vacancies/1796965250392",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3025,7 +3723,7 @@
     "source_url": "https://unjobs.org/vacancies/1796922037590",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Governance",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3041,7 +3739,7 @@
     "source_url": "https://unjobs.org/vacancies/1796922036702",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -3057,7 +3755,7 @@
     "source_url": "https://unjobs.org/vacancies/1796878869583",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3073,7 +3771,7 @@
     "source_url": "https://unjobs.org/vacancies/1796706074384",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Food Security & Livelihoods",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3089,7 +3787,7 @@
     "source_url": "https://unjobs.org/vacancies/1796706074596",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "M&E",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3105,7 +3803,7 @@
     "source_url": "https://unjobs.org/vacancies/1796706074790",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3121,7 +3819,7 @@
     "source_url": "https://unjobs.org/vacancies/1796706074002",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3137,7 +3835,7 @@
     "source_url": "https://unjobs.org/vacancies/1796706074202",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3153,7 +3851,7 @@
     "source_url": "https://unjobs.org/vacancies/1796792468576",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Director"
@@ -3169,7 +3867,7 @@
     "source_url": "https://unjobs.org/vacancies/1796685092159",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3185,7 +3883,7 @@
     "source_url": "https://unjobs.org/vacancies/1796619666377",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3201,7 +3899,7 @@
     "source_url": "https://unjobs.org/vacancies/1796385254601",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -3217,7 +3915,7 @@
     "source_url": "https://unjobs.org/vacancies/1796385246590",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3233,7 +3931,7 @@
     "source_url": "https://unjobs.org/vacancies/1796513666843",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3249,26 +3947,10 @@
     "source_url": "https://unjobs.org/vacancies/1796403639294",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
-  },
-  {
-    "title": "ILRI MSc. Graduate Fellowship: Restoration of Livestock Services in Conflict and Drought Affected Areas of Ethiopia (RESTORE), Addis Ababa, Ethiopia",
-    "organization": "International Livestock Research Institute (ILRI)",
-    "description": "",
-    "deadline": "2026-12-03T17:10:34Z",
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://unjobs.org/vacancies/1796297030270",
-    "source_domain": "unjobs.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:17.749Z",
-    "sector_norm": "IT & Technology",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
   },
   {
     "title": "CHIEF OF SECTION, ECONOMIC AFFAIRS, Addis Ababa",
@@ -3281,7 +3963,7 @@
     "source_url": "https://unjobs.org/vacancies/1796234450266",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Economic Development",
     "work_type_norm": "Full-time",
     "seniority": "Director"
@@ -3297,7 +3979,7 @@
     "source_url": "https://unjobs.org/vacancies/1796151312845",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3313,7 +3995,7 @@
     "source_url": "https://unjobs.org/vacancies/1795803657996",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3329,7 +4011,7 @@
     "source_url": "https://unjobs.org/vacancies/1795755656091",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3345,7 +4027,7 @@
     "source_url": "https://unjobs.org/vacancies/1795669301760",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Economic Development",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3361,7 +4043,7 @@
     "source_url": "https://unjobs.org/vacancies/1795323636043",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:24.191Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Director"
@@ -3377,7 +4059,7 @@
     "source_url": "https://unjobs.org/vacancies/1794924297410",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -3393,7 +4075,7 @@
     "source_url": "https://unjobs.org/vacancies/1795002675486",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Education",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -3409,7 +4091,7 @@
     "source_url": "https://unjobs.org/vacancies/1795002710134",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3425,7 +4107,7 @@
     "source_url": "https://unjobs.org/vacancies/1795002710784",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3441,7 +4123,7 @@
     "source_url": "https://unjobs.org/vacancies/1795002711419",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3457,26 +4139,10 @@
     "source_url": "https://unjobs.org/vacancies/1794978101442",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
-  },
-  {
-    "title": "Youth Enterprise Development, Market Systems and Inclusive Finance Specialist, Addis Ababa, Ethiopia",
-    "organization": "International Livestock Research Institute (ILRI)",
-    "description": "",
-    "deadline": "2026-11-17T22:11:39Z",
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://unjobs.org/vacancies/1794923745483",
-    "source_domain": "unjobs.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
-    "sector_norm": "Admin & Finance",
-    "work_type_norm": "Full-time",
-    "seniority": "Senior"
   },
   {
     "title": "Market System Development Advisor, Addis Ababa",
@@ -3489,7 +4155,7 @@
     "source_url": "https://unjobs.org/vacancies/1794459718620",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -3505,7 +4171,7 @@
     "source_url": "https://unjobs.org/vacancies/1794027662713",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3521,7 +4187,7 @@
     "source_url": "https://unjobs.org/vacancies/1793630305442",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -3537,7 +4203,7 @@
     "source_url": "https://unjobs.org/vacancies/1793630275655",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -3553,7 +4219,7 @@
     "source_url": "https://unjobs.org/vacancies/1793630261428",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -3569,7 +4235,7 @@
     "source_url": "https://unjobs.org/vacancies/1793630246725",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -3585,7 +4251,7 @@
     "source_url": "https://unjobs.org/vacancies/1793682094302",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -3601,7 +4267,7 @@
     "source_url": "https://unjobs.org/vacancies/1793403245027",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -3617,24 +4283,8 @@
     "source_url": "https://unjobs.org/vacancies/1792811694609",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Other",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
-  },
-  {
-    "title": "Field Program Coordinator, Addis Ababa, Ethiopia",
-    "organization": "Last Mile Health",
-    "description": "",
-    "deadline": "2026-10-24T10:09:20Z",
-    "published": null,
-    "country": "Ethiopia",
-    "city": null,
-    "source_url": "https://unjobs.org/vacancies/1792811706889",
-    "source_domain": "unjobs.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
-    "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
   },
@@ -3649,7 +4299,7 @@
     "source_url": "https://unjobs.org/vacancies/1792818067703",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:24.665Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3665,7 +4315,7 @@
     "source_url": "https://unjobs.org/vacancies/1792818066963",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3681,7 +4331,7 @@
     "source_url": "https://unjobs.org/vacancies/1792818065366",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3697,7 +4347,7 @@
     "source_url": "https://unjobs.org/vacancies/1792731673257",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -3713,7 +4363,7 @@
     "source_url": "https://unjobs.org/vacancies/1792645314527",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "M&E",
     "work_type_norm": "Full-time",
     "seniority": "Junior"
@@ -3729,7 +4379,7 @@
     "source_url": "https://unjobs.org/vacancies/1792213287296",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3745,7 +4395,7 @@
     "source_url": "https://unjobs.org/vacancies/1792213288057",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3761,7 +4411,7 @@
     "source_url": "https://unjobs.org/vacancies/1792126892831",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3777,7 +4427,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983214173",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:30.515Z",
     "sector_norm": "Education",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -3793,7 +4443,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983245879",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3809,7 +4459,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983309626",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -3825,7 +4475,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983308401",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3841,7 +4491,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983308816",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Education",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -3857,7 +4507,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983286988",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -3873,7 +4523,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983247930",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3889,7 +4539,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983246487",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -3905,7 +4555,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983245471",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Education",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -3921,7 +4571,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983245048",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Junior"
@@ -3937,7 +4587,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983244634",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Junior"
@@ -3953,7 +4603,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983244230",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
@@ -3969,7 +4619,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983243418",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Education",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -3985,7 +4635,7 @@
     "source_url": "https://unjobs.org/vacancies/1791983215528",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -4001,7 +4651,7 @@
     "source_url": "https://unjobs.org/vacancies/1791878158477",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Admin & Finance",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -4017,7 +4667,7 @@
     "source_url": "https://unjobs.org/vacancies/1790985649693",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -4033,7 +4683,7 @@
     "source_url": "https://unjobs.org/vacancies/1790985654994",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Gender",
     "work_type_norm": "Full-time",
     "seniority": "Senior"
@@ -4049,7 +4699,7 @@
     "source_url": "https://unjobs.org/vacancies/1790232187101",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:31.122Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Gender",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -4065,7 +4715,7 @@
     "source_url": "https://unjobs.org/vacancies/1788262946866",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:37.302Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "Education",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
@@ -4081,90 +4731,10 @@
     "source_url": "https://unjobs.org/vacancies/1769183258418",
     "source_domain": "unjobs.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:37.302Z",
+    "scraped_at": "2026-12-27T11:42:36.744Z",
     "sector_norm": "WASH",
     "work_type_norm": "Full-time",
     "seniority": "Manager"
-  },
-  {
-    "title": "Director, Information and Communication Job Details",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Director%2C-Information-and-Communication/1377817357/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:56.412Z",
-    "sector_norm": "Other",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
-  },
-  {
-    "title": "Recruitment Assistant (HRM) Job Details",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Recruitment-Assistant-%28HRM%29/1380199257/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:56.855Z",
-    "sector_norm": "HR",
-    "work_type_norm": "Full-time",
-    "seniority": "Junior"
-  },
-  {
-    "title": "Économiste de la santé 1 Détails du poste",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-%C3%89conomiste-de-la-sant%C3%A9-1/1380072357/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:57.248Z",
-    "sector_norm": "Other",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
-  },
-  {
-    "title": "Assistant au recrutement Détails du poste",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Assistant-au-recrutement/1380199357/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:57.580Z",
-    "sector_norm": "Other",
-    "work_type_norm": "Full-time",
-    "seniority": "Junior"
-  },
-  {
-    "title": "Human Resources Officer (Recruitment) Job Details",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Human-Resources-Officer-%28Recruitment%29/1380197457/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:33:57.935Z",
-    "sector_norm": "HR",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
   },
   {
     "title": "Programme de stages Détails du poste",
@@ -4177,24 +4747,8 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Programme-de-stages/765006802/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:00.289Z",
+    "scraped_at": "2026-12-27T11:42:01.655Z",
     "sector_norm": "Program/Project Management",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
-  },
-  {
-    "title": "Chargé des ressources humaines, spécialisé en recrutement Détails du poste",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Charg%C3%A9-des-ressources-humaines%2C-sp%C3%A9cialis%C3%A9-en-recrutement/1380197557/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:00.628Z",
-    "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
   },
@@ -4209,55 +4763,39 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Internship-Program/765006702/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:00.955Z",
+    "scraped_at": "2026-12-27T11:42:02.893Z",
     "sector_norm": "Program/Project Management",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
   },
   {
-    "title": "Directeur de l'Information et de la Communication Détails du poste",
+    "title": "Économiste de la santé 1 Détails du poste",
     "organization": "African Union",
     "description": "",
     "deadline": null,
     "published": null,
     "country": "Ethiopia",
     "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Directeur-de-l'Information-et-de-la-Communication/1377817257/",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-%C3%89conomiste-de-la-sant%C3%A9-1/1380072357/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:01.315Z",
+    "scraped_at": "2026-12-27T11:42:03.858Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
   },
   {
-    "title": "Health Economist (Africa CDC) Job Details",
+    "title": "Assistant aux opérations de la salle de contrôle de sécurité  (Africa CDC) Détails du poste",
     "organization": "African Union",
     "description": "",
     "deadline": null,
     "published": null,
     "country": "Ethiopia",
     "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Health-Economist-%28Africa-CDC%29/1380072257/",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Assistant-aux-op%C3%A9rations-de-la-salle-de-contr%C3%B4le-de-s%C3%A9curit%C3%A9-%28Africa-CDC%29-9000043/1380713357/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:01.653Z",
-    "sector_norm": "Health",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
-  },
-  {
-    "title": "Security Control Room Operation Assistant (Africa CDC) Job Details",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Security-Control-Room-Operation-Assistant-%28Africa-CDC%29-9000043/1380713257/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.010Z",
+    "scraped_at": "2026-12-27T11:42:04.979Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Junior"
@@ -4273,10 +4811,42 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Chef-d'%C3%A9quipe-salle-de-contr%C3%B4le-et-des-Op%C3%A9rations-%28Africa-CDC%29-9000043/1380711957/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.378Z",
+    "scraped_at": "2026-12-27T11:42:06.954Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
+  },
+  {
+    "title": "Human Resources Officer (Recruitment) Job Details",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Human-Resources-Officer-%28Recruitment%29/1380197457/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:42:09.901Z",
+    "sector_norm": "HR",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Security Control Room Operation Assistant (Africa CDC) Job Details",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Security-Control-Room-Operation-Assistant-%28Africa-CDC%29-9000043/1380713257/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:42:11.187Z",
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Junior"
   },
   {
     "title": "Finance Officer - Certification (AfCFTA) 1 Job Details",
@@ -4289,24 +4859,8 @@
     "source_url": "https://jobs.au.int/job/Accra-Finance-Officer-Certification-%28AfCFTA%29-1/1380226357/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:04.747Z",
+    "scraped_at": "2026-12-27T11:42:12.190Z",
     "sector_norm": "Admin & Finance",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
-  },
-  {
-    "title": "Financial Review and Monitoring Officer Job Details",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Accra-Financial-Review-and-Monitoring-Officer/1380486157/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:05.115Z",
-    "sector_norm": "M&E",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
   },
@@ -4321,55 +4875,7 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Security-Patrol-and-Intervention-Assistant-%28Africa-CDC%29-9000043/1380714957/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:05.475Z",
-    "sector_norm": "Other",
-    "work_type_norm": "Full-time",
-    "seniority": "Junior"
-  },
-  {
-    "title": "Control Room Operations - Team Lead (Africa CDC) Job Details",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Control-Room-Operations-Team-Lead-%28Africa-CDC%29-9000043/1380712057/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:07.814Z",
-    "sector_norm": "Other",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
-  },
-  {
-    "title": "Chargé des finances - Certification (ZLECAf) 1 Détails du poste",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Accra-Charg%C3%A9-des-finances-Certification-%28ZLECAf%29-1/1380226257/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:08.172Z",
-    "sector_norm": "Admin & Finance",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
-  },
-  {
-    "title": "Assistant aux opérations de la salle de contrôle de sécurité  (Africa CDC) Détails du poste",
-    "organization": "African Union",
-    "description": "",
-    "deadline": null,
-    "published": null,
-    "country": "Ethiopia",
-    "city": "Addis Ababa",
-    "source_url": "https://jobs.au.int/job/Addis-Ababa-Assistant-aux-op%C3%A9rations-de-la-salle-de-contr%C3%B4le-de-s%C3%A9curit%C3%A9-%28Africa-CDC%29-9000043/1380713357/",
-    "source_domain": "jobs.au.int",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:08.527Z",
+    "scraped_at": "2026-12-27T11:42:13.394Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Junior"
@@ -4385,10 +4891,58 @@
     "source_url": "https://jobs.au.int/job/Accra-Charge%28e%29-de-l'examen-et-du-suivi-financier/1380486257/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:08.900Z",
+    "scraped_at": "2026-12-27T11:42:15.432Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
+  },
+  {
+    "title": "Chargé des finances - Certification (ZLECAf) 1 Détails du poste",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Accra-Charg%C3%A9-des-finances-Certification-%28ZLECAf%29-1/1380226257/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:42:18.932Z",
+    "sector_norm": "Admin & Finance",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Recruitment Assistant (HRM) Job Details",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Recruitment-Assistant-%28HRM%29/1380199257/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:42:19.856Z",
+    "sector_norm": "HR",
+    "work_type_norm": "Full-time",
+    "seniority": "Junior"
+  },
+  {
+    "title": "Assistant au recrutement Détails du poste",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Assistant-au-recrutement/1380199357/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:42:20.756Z",
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Junior"
   },
   {
     "title": "Assistant de patrouille et d'intervention de sécurité (Africa CDC) Détails du poste",
@@ -4401,10 +4955,106 @@
     "source_url": "https://jobs.au.int/job/Addis-Ababa-Assistant-de-patrouille-et-d'intervention-de-s%C3%A9curit%C3%A9-%28Africa-CDC%29-9000043/1380715057/",
     "source_domain": "jobs.au.int",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:09.239Z",
+    "scraped_at": "2026-12-27T11:42:21.910Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Junior"
+  },
+  {
+    "title": "Control Room Operations - Team Lead (Africa CDC) Job Details",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Control-Room-Operations-Team-Lead-%28Africa-CDC%29-9000043/1380712057/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:42:23.127Z",
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Director, Information and Communication Job Details",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Director%2C-Information-and-Communication/1377817357/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:42:26.326Z",
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Chargé des ressources humaines, spécialisé en recrutement Détails du poste",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Charg%C3%A9-des-ressources-humaines%2C-sp%C3%A9cialis%C3%A9-en-recrutement/1380197557/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:42:28.649Z",
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Directeur de l'Information et de la Communication Détails du poste",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Directeur-de-l'Information-et-de-la-Communication/1377817257/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:42:29.995Z",
+    "sector_norm": "Other",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Financial Review and Monitoring Officer Job Details",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Accra-Financial-Review-and-Monitoring-Officer/1380486157/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:42:31.162Z",
+    "sector_norm": "M&E",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
+  },
+  {
+    "title": "Health Economist (Africa CDC) Job Details",
+    "organization": "African Union",
+    "description": "",
+    "deadline": null,
+    "published": null,
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "source_url": "https://jobs.au.int/job/Addis-Ababa-Health-Economist-%28Africa-CDC%29/1380072257/",
+    "source_domain": "jobs.au.int",
+    "content_type": "job",
+    "scraped_at": "2026-12-27T11:42:32.433Z",
+    "sector_norm": "Health",
+    "work_type_norm": "Full-time",
+    "seniority": "Mid-level"
   },
   {
     "title": "Demography and Social Statistics Consultancy",
@@ -4417,7 +5067,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/289993?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:12.268Z",
+    "scraped_at": "2026-12-27T11:42:35.670Z",
     "raw_fields": {
       "jobLevel": "CON",
       "categoryCode": "CON",
@@ -4440,7 +5090,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/290670?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:12.269Z",
+    "scraped_at": "2026-12-27T11:42:35.670Z",
     "raw_fields": {
       "jobLevel": "NO-B",
       "categoryCode": "NPO",
@@ -4463,7 +5113,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/290831?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:12.269Z",
+    "scraped_at": "2026-12-27T11:42:35.670Z",
     "raw_fields": {
       "jobLevel": "P-2",
       "categoryCode": "PD",
@@ -4472,29 +5122,6 @@
       "jobNetwork": "Political, Peace and Humanitarian"
     },
     "sector_norm": "Program/Project Management",
-    "work_type_norm": "Full-time",
-    "seniority": "Mid-level"
-  },
-  {
-    "title": "International Consultant – Country Health Financing Analytics",
-    "organization": "Economic Commission for Africa",
-    "description": "Result of Service ECA will have a documented evidence base and country diagnostics to guide its health financing support in Ethiopia. The analysis will identify priority funding and budget execution gaps, explain which financing options warrant further work, and set out what evidence or decisions are needed next. Work Location Addis Ababa Expected duration 12 months Duties and Responsibilities The Macroeconomics and Governance Division (MGD) is headed by a Director and reports to the Deputy Exec",
-    "deadline": "2026-12-27T04:59:59.000Z",
-    "published": "2026-12-20T05:00:00.000Z",
-    "country": "Ethiopia",
-    "city": "ADDIS ABABA",
-    "source_url": "https://careers.un.org/jobSearchDescription/289797?language=en",
-    "source_domain": "careers.un.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:12.269Z",
-    "raw_fields": {
-      "jobLevel": "CON",
-      "categoryCode": "CON",
-      "jobCategory": "Affiliate Personnel – Consultants/Individual Contractors",
-      "jobFamily": "Economic Affairs",
-      "jobNetwork": ""
-    },
-    "sector_norm": "Health",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
   },
@@ -4509,7 +5136,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/289587?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:12.269Z",
+    "scraped_at": "2026-12-27T11:42:35.671Z",
     "raw_fields": {
       "jobLevel": "NO-B",
       "categoryCode": "NPO",
@@ -4532,7 +5159,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/290504?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:12.269Z",
+    "scraped_at": "2026-12-27T11:42:35.671Z",
     "raw_fields": {
       "jobLevel": "G-6",
       "categoryCode": "GS",
@@ -4555,7 +5182,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/289201?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:12.270Z",
+    "scraped_at": "2026-12-27T11:42:35.671Z",
     "raw_fields": {
       "jobLevel": "P-3",
       "categoryCode": "PD",
@@ -4578,7 +5205,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/289117?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:12.270Z",
+    "scraped_at": "2026-12-27T11:42:35.672Z",
     "raw_fields": {
       "jobLevel": "P-5",
       "categoryCode": "PD",
@@ -4601,7 +5228,7 @@
     "source_url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/requisitions?keyword=NORCAP",
     "source_domain": "oraclecloud.com",
     "content_type": "job",
-    "scraped_at": "2026-12-26T11:34:41.901Z",
+    "scraped_at": "2026-12-27T11:42:55.997Z",
     "sector_norm": "Other",
     "work_type_norm": "Full-time",
     "seniority": "Mid-level"
