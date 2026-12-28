@@ -1,5 +1,25 @@
 [
   {
+    "title": "FINANCE ASSISTANT, G6",
+    "organization": "Economic Commission for Africa",
+    "description": "Org. Setting and Reporting ECA's mission is to deliver ideas and actions for an empowered and transformed Africa; informed by the 2030 Sustainable Development Goals and Agenda 2063. The mission is guided by ECA's five new strategic directions which are: Advancing ECA's position as a premier knowledge institution that builds on its unique position and privilege to bring global solutions to the continent's problems and take local solution to the continent; developing macroeconomic and structural p",
+    "deadline": "2027-01-27T04:59:59.000Z",
+    "published": "2026-12-28T05:00:00.000Z",
+    "country": "Ethiopia",
+    "city": "ADDIS ABABA",
+    "source_url": "https://careers.un.org/jobSearchDescription/291102?language=en",
+    "source_domain": "careers.un.org",
+    "content_type": "job",
+    "scraped_at": "2026-12-28T14:03:04.600Z",
+    "raw_fields": {
+      "jobLevel": "G-6",
+      "categoryCode": "GS",
+      "jobCategory": "General Service and Related Categories",
+      "jobFamily": "Finance",
+      "jobNetwork": "Management and Administration"
+    }
+  },
+  {
     "title": "Demography and Social Statistics Consultancy",
     "organization": "Economic Commission for Africa",
     "description": "Result of Service • Comprehensive analytical reports and thematic briefs on key socio-demographic issues (e.g., population growth and distribution, age and sex structures, urbanization, fertility, mortality, migration, education, health, gender, youth). • Data visualizations, dashboards, and statistical tables for dissemination. • Training materials and reports on capacity-building activities conducted. • Technical notes and recommendations on data collection, processing, and analysis methodolog",
@@ -10,33 +30,13 @@
     "source_url": "https://careers.un.org/jobSearchDescription/289993?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-27T11:42:35.670Z",
+    "scraped_at": "2026-12-28T14:03:04.600Z",
     "raw_fields": {
       "jobLevel": "CON",
       "categoryCode": "CON",
       "jobCategory": "Affiliate Personnel – Consultants/Individual Contractors",
       "jobFamily": "Population Affairs",
       "jobNetwork": ""
-    }
-  },
-  {
-    "title": "ASSOCIATE FINANCE OFFICER (Temporary Job Opening), NOB",
-    "organization": "Economic Commission for Africa",
-    "description": "Org. Setting and Reporting ECA's mission is to deliver ideas and actions for an empowered and transformed Africa; informed by the 2030 Agenda and Agenda 2063. The mission is guided by ECA's five strategic directions which are advancing ECA's position as a premier knowledge institution that builds on its unique position and privilege to bring global solutions to the continent's problems and take local solutions to the continent; developing macroeconomic and structural policy options to accelerate",
-    "deadline": "2026-12-29T04:59:59.000Z",
-    "published": "2026-12-22T05:00:00.000Z",
-    "country": "Ethiopia",
-    "city": "ADDIS ABABA",
-    "source_url": "https://careers.un.org/jobSearchDescription/290670?language=en",
-    "source_domain": "careers.un.org",
-    "content_type": "job",
-    "scraped_at": "2026-12-27T11:42:35.670Z",
-    "raw_fields": {
-      "jobLevel": "NO-B",
-      "categoryCode": "NPO",
-      "jobCategory": "National Professional Officers",
-      "jobFamily": "Finance",
-      "jobNetwork": "Management and Administration"
     }
   },
   {
@@ -50,13 +50,33 @@
     "source_url": "https://careers.un.org/jobSearchDescription/290831?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-27T11:42:35.670Z",
+    "scraped_at": "2026-12-28T14:03:04.600Z",
     "raw_fields": {
       "jobLevel": "P-2",
       "categoryCode": "PD",
       "jobCategory": "Professional and Higher Categories",
       "jobFamily": "Humanitarian Affairs",
       "jobNetwork": "Political, Peace and Humanitarian"
+    }
+  },
+  {
+    "title": "ASSOCIATE FINANCE OFFICER (Temporary Job Opening), NOB",
+    "organization": "Economic Commission for Africa",
+    "description": "Org. Setting and Reporting ECA's mission is to deliver ideas and actions for an empowered and transformed Africa; informed by the 2030 Agenda and Agenda 2063. The mission is guided by ECA's five strategic directions which are advancing ECA's position as a premier knowledge institution that builds on its unique position and privilege to bring global solutions to the continent's problems and take local solutions to the continent; developing macroeconomic and structural policy options to accelerate",
+    "deadline": "2026-12-29T04:59:59.000Z",
+    "published": "2026-12-22T05:00:00.000Z",
+    "country": "Ethiopia",
+    "city": "ADDIS ABABA",
+    "source_url": "https://careers.un.org/jobSearchDescription/290670?language=en",
+    "source_domain": "careers.un.org",
+    "content_type": "job",
+    "scraped_at": "2026-12-28T14:03:04.600Z",
+    "raw_fields": {
+      "jobLevel": "NO-B",
+      "categoryCode": "NPO",
+      "jobCategory": "National Professional Officers",
+      "jobFamily": "Finance",
+      "jobNetwork": "Management and Administration"
     }
   },
   {
@@ -70,7 +90,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/289587?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-27T11:42:35.671Z",
+    "scraped_at": "2026-12-28T14:03:04.601Z",
     "raw_fields": {
       "jobLevel": "NO-B",
       "categoryCode": "NPO",
@@ -90,7 +110,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/290504?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-27T11:42:35.671Z",
+    "scraped_at": "2026-12-28T14:03:04.601Z",
     "raw_fields": {
       "jobLevel": "G-6",
       "categoryCode": "GS",
@@ -110,7 +130,7 @@
     "source_url": "https://careers.un.org/jobSearchDescription/289201?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-27T11:42:35.671Z",
+    "scraped_at": "2026-12-28T14:03:04.601Z",
     "raw_fields": {
       "jobLevel": "P-3",
       "categoryCode": "PD",
@@ -123,14 +143,14 @@
     "title": "CHIEF OF SECTION, ECONOMIC AFFAIRS, P5",
     "organization": "Economic Commission for Africa",
     "description": "Org. Setting and Reporting ECA’s mission is to deliver ideas and actions for an empowered and transformed Africa; informed by the 2030 Agenda and Agenda 2063. The mission will be guided by ECA’s five strategic directions which are:(a) Advancing ECA’s position as a premier knowledge institution that builds on its unique position and privilege to bring global solutions to the continent’s problems and take local solution to the continent; (b) Developing macroeconomic and structural policy options t",
-    "deadline": "2027-01-01T04:59:59.000Z",
+    "deadline": "2027-01-16T04:59:59.000Z",
     "published": "2026-12-02T05:00:00.000Z",
     "country": "Ethiopia",
     "city": "ADDIS ABABA",
     "source_url": "https://careers.un.org/jobSearchDescription/289117?language=en",
     "source_domain": "careers.un.org",
     "content_type": "job",
-    "scraped_at": "2026-12-27T11:42:35.672Z",
+    "scraped_at": "2026-12-28T14:03:04.602Z",
     "raw_fields": {
       "jobLevel": "P-5",
       "categoryCode": "PD",
