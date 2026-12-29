@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "scraped_at": "2026-12-28T14:03:51.765Z",
-    "count": 7
+    "scraped_at": "2026-12-29T13:27:51.202Z",
+    "count": 6
   },
   "opportunities": [
     {
@@ -15,7 +15,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487725",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-28T14:02:13.822Z",
+      "scraped_at": "2026-12-29T13:26:11.501Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -36,7 +36,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485925",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-28T14:02:13.822Z",
+      "scraped_at": "2026-12-29T13:26:11.501Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -57,7 +57,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485464",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-28T14:02:13.822Z",
+      "scraped_at": "2026-12-29T13:26:11.501Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -78,7 +78,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-28T14:02:13.822Z",
+      "scraped_at": "2026-12-29T13:26:11.501Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
@@ -99,34 +99,13 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485035",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-28T14:02:13.822Z",
+      "scraped_at": "2026-12-29T13:26:11.501Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
         "project_name": "Horn of Africa Initiative: Regional Economic Corridor Project (Addis-Djibouti Corridor)",
         "project_id": "P174485",
         "bid_reference": "ET-ERA-535706-GO-RFB",
-        "sector": ""
-      }
-    },
-    {
-      "title": "Procurement of Gabion and Wire for Natural Resource Intervention area in 800 M3 for Twenty (20) project woredas.",
-      "organization": "World Bank",
-      "description": "Procurement of Gabion and Wire for Natural Resource Intervention area in 800 M3 for Twenty (20) project woredas.\n\nProject: Lowlands Livelihood Resilience Project, Phase Two (LLRP II)\n\nMethod: Request for Bids\n\nNotice Type: Invitation for Bids\n\nReference: ET-SOM- RPCU-570435-GO-RFB\n\nContact: Jigjiga, Ethiopia",
-      "deadline": "2026-12-28",
-      "published": null,
-      "country": "Ethiopia",
-      "city": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484254",
-      "source_domain": "worldbank.org",
-      "content_type": "consulting",
-      "scraped_at": "2026-12-28T14:02:13.822Z",
-      "raw_fields": {
-        "notice_type": "Invitation for Bids",
-        "procurement_method": "Request for Bids",
-        "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-        "project_id": "P180076",
-        "bid_reference": "ET-SOM- RPCU-570435-GO-RFB",
         "sector": ""
       }
     },
@@ -141,7 +120,7 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480895",
       "source_domain": "worldbank.org",
       "content_type": "consulting",
-      "scraped_at": "2026-12-28T14:02:13.822Z",
+      "scraped_at": "2026-12-29T13:26:11.501Z",
       "raw_fields": {
         "notice_type": "Invitation for Bids",
         "procurement_method": "Request for Bids",
