@@ -1,1 +1,272 @@
-[]
+[
+  {
+    "title": "General Counsel (remote)",
+    "organization": "Canonical",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-27",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/general-counsel-remote-at-canonical-4491067892",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:41.680Z",
+    "raw_fields": {
+      "li_job_id": "4491067892",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Head of Engineering",
+    "organization": "Chapa",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-28",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/head-of-engineering-at-chapa-4505528392",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:41.680Z",
+    "raw_fields": {
+      "li_job_id": "4505528392",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Finance Manager",
+    "organization": "People First Consult",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-28",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/finance-manager-at-people-first-consult-4505804225",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:41.680Z",
+    "raw_fields": {
+      "li_job_id": "4505804225",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Senior Sales Officer",
+    "organization": "BoldMark Trading",
+    "description": "",
+    "deadline": null,
+    "published": "2027-01-01",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-sales-officer-at-boldmark-trading-4456496178",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:41.681Z",
+    "raw_fields": {
+      "li_job_id": "4456496178",
+      "location_raw": "Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Fluent english teacher",
+    "organization": "English Guru",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-31",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/fluent-english-teacher-4507801027",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:41.681Z",
+    "raw_fields": {
+      "li_job_id": "4507801027",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Junior Consultant",
+    "organization": "GHF Economic Consultancy & Research",
+    "description": "",
+    "deadline": null,
+    "published": "2027-01-01",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/junior-consultant-at-ghf-economic-consultancy-research-4507887435",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:41.681Z",
+    "raw_fields": {
+      "li_job_id": "4507887435",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Senior Structural Engineer",
+    "organization": "Vertex Enginnering Ethiopia",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-31",
+    "country": "",
+    "city": "Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/senior-structural-engineer-4505719948",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:41.682Z",
+    "raw_fields": {
+      "li_job_id": "4505719948",
+      "location_raw": "Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Veterinarian",
+    "organization": "Somali Region Veterinary Association (SORVA)",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-31",
+    "country": "",
+    "city": "Afder, Somali Region, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/veterinarian-4505756581",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:43.423Z",
+    "raw_fields": {
+      "li_job_id": "4505756581",
+      "location_raw": "Afder, Somali Region, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "HR and Administration Officer Ethiopia North Afar",
+    "organization": "Norwegian Refugee Council",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-30",
+    "country": "",
+    "city": "Zone 3, Afar Region, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/hr-and-administration-officer-ethiopia-north-afar-at-norwegian-refugee-council-4507034385",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:43.424Z",
+    "raw_fields": {
+      "li_job_id": "4507034385",
+      "location_raw": "Zone 3, Afar Region, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Coffee Cuppers & Quality Control Specialists (SCA Standards / Q Graders)",
+    "organization": "Kerchanshe Group",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-28",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/coffee-cuppers-quality-control-specialists-sca-standards-q-graders-at-kerchanshe-group-4506689131",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:43.424Z",
+    "raw_fields": {
+      "li_job_id": "4506689131",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Sales And Marketing",
+    "organization": "Eduspark Educational Consultancy and Training Service",
+    "description": "",
+    "deadline": null,
+    "published": "2027-01-01",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/sales-and-marketing-4505749927",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:43.424Z",
+    "raw_fields": {
+      "li_job_id": "4505749927",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Zonal TB Project Coordinator",
+    "organization": "Management Sciences for Health",
+    "description": "",
+    "deadline": null,
+    "published": "2027-01-01",
+    "country": "",
+    "city": "Bahir Dar, Amhara Region, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/zonal-tb-project-coordinator-at-management-sciences-for-health-4491810424",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:43.424Z",
+    "raw_fields": {
+      "li_job_id": "4491810424",
+      "location_raw": "Bahir Dar, Amhara Region, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Production Support / Sustaining Engineer",
+    "organization": "TOPPAN Security Ethiopia",
+    "description": "",
+    "deadline": null,
+    "published": "2027-01-01",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/production-support-sustaining-engineer-at-toppan-security-ethiopia-4505789849",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:43.425Z",
+    "raw_fields": {
+      "li_job_id": "4505789849",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Medical Laboratory Technologist",
+    "organization": "Univers Medical Center",
+    "description": "",
+    "deadline": null,
+    "published": "2026-12-31",
+    "country": "",
+    "city": "Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/medical-laboratory-technologist-4507526368",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:43.425Z",
+    "raw_fields": {
+      "li_job_id": "4507526368",
+      "location_raw": "Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  },
+  {
+    "title": "Secretary – Local Agent in the Administrative Section - Vacancy notice number 295343",
+    "organization": "EUBAM Libya",
+    "description": "",
+    "deadline": null,
+    "published": "2027-01-01",
+    "country": "",
+    "city": "Addis Ababa, Addis Ababa, Ethiopia",
+    "source_url": "https://et.linkedin.com/jobs/view/secretary-%E2%80%93-local-agent-in-the-administrative-section-vacancy-notice-number-295343-at-eubam-libya-4507853622",
+    "source_domain": "linkedin.com",
+    "content_type": "job",
+    "scraped_at": "2027-01-01T13:30:43.425Z",
+    "raw_fields": {
+      "li_job_id": "4507853622",
+      "location_raw": "Addis Ababa, Addis Ababa, Ethiopia"
+    },
+    "_sourceId": "linkedin-ethiopia"
+  }
+]
